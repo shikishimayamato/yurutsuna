@@ -422,6 +422,7 @@ $('#profileRenameForm').addEventListener('submit', async event => {
 // PWAやLINE内ブラウザーではポップアップが制限されることがあるため、失敗時は既存ログインに戻れます。
 function makeLineProvider() {
   const provider = new OAuthProvider('oidc.line');
+  provider.setCustomParameters({ disable_auto_login: 'true' });
   provider.addScope('openid');
   provider.addScope('profile');
   return provider;
