@@ -103,7 +103,7 @@ a,.subtleLink{color:#506e3a}
 <meta name="mobile-web-app-capable" content="yes">
 </head><body>
 <div class="app">
-<header class="top"><div class="brand"><div class="logo"><img src="./icon-192.png?v=olive2" alt="オリーブの輪・ゆるつな香川のロゴ" width="45" height="45"></div><div><h1>ゆるつな香川</h1><div class="muted">香川県ゆるつな倶楽部・会員専用アプリ v2.10</div></div></div><div id="account" class="row"></div></header>
+<header class="top"><div class="brand"><div class="logo"><img src="./icon-192.png?v=olive2" alt="オリーブの輪・ゆるつな香川のロゴ" width="45" height="45"></div><div><h1>ゆるつな香川</h1><div class="muted">香川県ゆるつな倶楽部・会員専用アプリ v2.11</div></div></div><div id="account" class="row"></div></header>
 
 <div id="updateBanner" class="update-banner hide" role="status"><span>新しいバージョンがあります。入力内容を保存してから更新してください。</span><button type="button" class="btn small" id="applyPwaUpdate">更新する</button></div>
 <!-- v2.9: LINEから外部ブラウザーへ移動し、スマホに追加する案内。ホーム画面アイコンからの起動時には隠す -->
@@ -130,7 +130,7 @@ a,.subtleLink{color:#506e3a}
 <div id="login" class="panel hide"><h2>会員ログイン</h2>
 <div class="line-cta"><button type="button" id="lineLoginButton" class="btn line">LINEでログイン・入会申請</button>
 <p class="muted">新しいパスワードは不要です。初めての方は、LINEでの本人認証後にLINEグループ名で入会申請してください。管理者の承認後に利用できます。</p>
-<p class="notice"><strong>すでにメールで登録した方：</strong>先に下のメールログインを使い、マイページの「LINEと連携」を行ってください。既存の参加履歴を引き継げます。</p>
+<p class="notice"><strong>すでにメールで登録し、まだLINE連携していない方：</strong>先に下のメールログインを使い、マイページの「LINEと連携」を行ってください。既存の参加履歴を引き継げます。</p>
 <p id="lineLoginErr" class="err" role="alert"></p></div><div class="auth-separator">または従来の方法</div>
 <p class="muted">登録済みのメールアドレスとパスワードでもログインできます。</p><form id="loginForm" class="stack"><div class="field"><label for="email">メールアドレス</label><input id="email" type="email" autocomplete="username" required></div><div class="field"><label for="password">パスワード</label><input id="password" type="password" autocomplete="current-password" required></div><button class="btn" type="submit">ログインする</button><div id="loginErr" class="err" role="alert"></div></form><div class="row" style="margin-top:14px"><button type="button" id="showSignup" class="btn outline">初めての方：入会申請</button><button type="button" id="resetPassword" class="btn light">🔑 パスワードを忘れた方</button></div>
 <section id="passwordResetPanel" class="password-reset-box hide" aria-labelledby="resetHeading">
@@ -149,7 +149,31 @@ a,.subtleLink{color:#506e3a}
 <div id="signup" class="panel hide"><h2>新規入会申請</h2><p class="muted">香川県ゆるつな倶楽部のLINEグループ参加者向けです。申請後、管理者がLINE上の所属を確認し、承認すると利用を開始できます。</p><form id="signupForm" class="stack"><div class="field"><label for="signupName">LINEグループで使用している表示名 *</label><input id="signupName" minlength="1" maxlength="40" autocomplete="nickname" required placeholder="例：うっちー"></div><div class="field"><label for="signupEmail">メールアドレス *</label><input id="signupEmail" type="email" autocomplete="email" required></div><div class="field"><label for="signupPassword">パスワード（6文字以上）*</label><input id="signupPassword" type="password" minlength="6" autocomplete="new-password" required></div><div class="field"><label for="signupPasswordConfirm">パスワード（確認）*</label><input id="signupPasswordConfirm" type="password" minlength="6" autocomplete="new-password" required></div><div class="field"><label for="signupNote">運営者へのメッセージ（任意・200文字以内）</label><textarea id="signupNote" maxlength="200" placeholder="LINE上で運営者がご本人を確認できる情報など"></textarea></div><p class="notice">本アプリはLINEグループとは自動連携していません。管理者がLINEグループの参加状況を確認してから承認します。パスワードは運営者に伝えないでください。</p><button class="btn" id="submitSignup" type="submit">登録して入会を申請する</button><div id="signupErr" class="err" role="alert"></div></form><button id="backToLogin" class="subtleLink">ログイン画面へ戻る</button></div>
 <div id="pending" class="panel hide"><h2>入会申請を受け付けました</h2><p>管理者による確認・承認をお待ちください。</p><p id="pendingInfo" class="pendingHelp"></p><p class="muted">LINEグループへの参加状況を管理者が確認します。承認後、この画面を再読み込みするとイベントが利用できます。自動通知メールは現段階では送信されません。</p><button class="btn light" id="logoutPending">ログアウト</button></div>
 <div id="accessBlocked" class="panel hide"><h2 id="blockedTitle">利用を確認できません</h2><p id="blockedDescription"></p><p class="muted">お心当たりがない場合は、運営者に直接お問い合わせください。</p><button class="btn light" id="logoutBlocked">ログアウト</button></div>
-<div id="notMember" class="panel hide"><h2>入会申請が未登録です</h2><p>初めてLINEでログインした方は、この画面で入会申請をしてください。すでにメールで登録済みなのにこの画面になった方は、申請せずにログアウトしてメールでログインし、マイページからLINE連携してください。</p><form id="applyForm" class="stack"><div class="field"><label for="applyName">LINEグループの表示名</label><input id="applyName" minlength="1" maxlength="40" required></div><div class="field"><label for="applyNote">運営者へのメッセージ（任意）</label><textarea id="applyNote" maxlength="200"></textarea></div><button class="btn" id="applySubmit" type="submit">入会申請を登録する</button><p id="applyErr" class="err" role="alert"></p></form><button class="btn light" id="logoutWaiting" style="margin-top:12px">ログアウト</button></div>
+<div id="notMember" class="panel hide">
+<h2>会員登録を確認してください</h2>
+<section id="existingMemberRecoveryCard" class="line-cta hide">
+  <strong>すでにメールで会員登録している方</strong>
+  <p>もう一度入会申請する必要はありません。既存の会員情報・参加履歴・管理者権限をそのまま使えます。</p>
+  <button type="button" id="startExistingRecovery" class="btn line">既存会員としてメールログインする</button>
+  <div id="existingRecoveryConfirm" class="notice hide">
+    <p>LINEログイン時に作成された「入会申請のない仮の認証アカウント」だけを削除して、メールログインに戻ります。LINE本体のアカウントと、すでに登録された会員・イベント・参加履歴は削除しません。</p>
+    <div class="row" style="margin-top:10px">
+      <button type="button" id="confirmExistingRecovery" class="btn">確認して進む</button>
+      <button type="button" id="cancelExistingRecovery" class="btn outline">戻る</button>
+    </div>
+  </div>
+  <p id="existingRecoveryErr" class="err" role="alert"></p>
+</section>
+<h3 style="margin-top:22px">初めて利用する方</h3>
+<p>LINEグループの表示名を入力して入会申請してください。管理者の承認後に利用できます。</p>
+<form id="applyForm" class="stack">
+  <div class="field"><label for="applyName">LINEグループの表示名</label><input id="applyName" minlength="1" maxlength="40" required></div>
+  <div class="field"><label for="applyNote">運営者へのメッセージ（任意）</label><textarea id="applyNote" maxlength="200"></textarea></div>
+  <button class="btn" id="applySubmit" type="submit">入会申請を登録する</button>
+  <p id="applyErr" class="err" role="alert"></p>
+</form>
+<button class="btn light" id="logoutWaiting" style="margin-top:12px">ログアウト</button>
+</div>
 <div id="main" class="hide"><div class="intro"><span class="badge">会員なら誰でも企画OK</span><h2>イベントを企画しよう！</h2></div>
 <nav class="nav"><button data-tab="events" class="active">🎉 イベント</button><button data-tab="calendar">🗓 カレンダー</button><button data-tab="profile">👤 マイページ</button><button data-tab="admin" id="adminTab" class="hide">🛡 会員管理</button></nav>
 <section id="eventsPage"><div class="row" style="margin:6px 0 16px"><div><h2>イベント一覧</h2><div id="eventTotal" class="muted"></div></div><button id="newEvent" class="btn">＋ イベントを企画する</button></div>
@@ -200,7 +224,7 @@ a,.subtleLink{color:#506e3a}
 </div>
 <script type="module">
 import { initializeApp } from 'https://www.gstatic.com/firebasejs/13.0.0/firebase-app.js';
-import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, createUserWithEmailAndPassword, sendPasswordResetEmail, signOut, OAuthProvider, signInWithPopup, linkWithPopup } from 'https://www.gstatic.com/firebasejs/13.0.0/firebase-auth.js';
+import { getAuth, onAuthStateChanged, signInWithEmailAndPassword, createUserWithEmailAndPassword, sendPasswordResetEmail, signOut, OAuthProvider, signInWithPopup, linkWithPopup, deleteUser, reauthenticateWithPopup } from 'https://www.gstatic.com/firebasejs/13.0.0/firebase-auth.js';
 import {
   getFirestore, collection, doc, getDoc, getDocFromServer, getDocsFromServer, addDoc, setDoc, updateDoc, deleteDoc, where,
   onSnapshot, serverTimestamp, writeBatch, query, orderBy, limit
@@ -229,6 +253,10 @@ let identityUnsub = null, dataUnsubs = [], adminUnsubs = [];
 let dataStarted = false, adminStarted = false, memberReady = false;
 let activeTab = 'events', month = new Date(), selectedManage = null;
 let authGeneration = 0;
+function isUnregisteredLineOnlyUser(user) {
+ const providers = user?.providerData?.map(p => p.providerId).filter(Boolean) || [];
+ return providers.length === 1 && providers[0] === 'oidc.line';
+}
 
 function message(text) { $('#status').textContent = text; show('#status', true); }
 function errorText(error) {
@@ -333,6 +361,8 @@ try {
       if (!snap.exists()) {
         member = null; memberReady = false; clearData();
         show('#main', false); show('#notMember', true); show('#pending', false); show('#accessBlocked', false); show('#status', false);
+         show('#existingMemberRecoveryCard', isUnregisteredLineOnlyUser(user));
+         show('#existingRecoveryConfirm', false);
         return;
       }
       const oldRole = member?.role;
@@ -459,7 +489,49 @@ $('#linkLineButton').addEventListener('click', async () => {
     if (result.user.uid !== originalUid) throw new Error('元の会員アカウントと一致しません。運営者に連絡してください。');
     renderLineLink();
     toast('LINE連携が完了しました。次回からLINEでログインできます。');
-  } catch (err) { $('#lineLinkErr').textContent = authError(err); }
+  } catch (err) {
+    $('#lineLinkErr').textContent = err?.code === 'auth/credential-already-in-use'
+      ? 'そのLINEアカウントは別の認証IDで使われています。以前LINEログインを試した方は、一度ログアウトしてLINEログインし、「既存会員としてメールログインする」から未申請の認証データを整理してください。LINE側ですでに会員登録済みの場合は運営者へご相談ください。'
+      : authError(err);
+  }
+  finally { button.disabled = false; }
+});
+// 会員情報が存在しないLINE認証IDだけを整理し、元のメール会員IDでLINE連携する。
+$('#startExistingRecovery').addEventListener('click', () => {
+  $('#existingRecoveryErr').textContent = '';
+  show('#existingRecoveryConfirm', true);
+});
+$('#cancelExistingRecovery').addEventListener('click', () => show('#existingRecoveryConfirm', false));
+$('#confirmExistingRecovery').addEventListener('click', async () => {
+  const button = $('#confirmExistingRecovery');
+  const errorBox = $('#existingRecoveryErr');
+  errorBox.textContent = '';
+  button.disabled = true;
+  try {
+    const orphan = auth.currentUser;
+    if (!orphan || member !== null || !isUnregisteredLineOnlyUser(orphan)) {
+      throw new Error('この操作はLINEログイン後の未申請アカウントだけに利用できます。');
+    }
+    async function verifyEmptyAccount() {
+      if (auth.currentUser?.uid !== orphan.uid || member !== null) {
+        throw new Error('認証状態が変わりました。最初からやり直してください。');
+      }
+      const latest = await getDocFromServer(doc(db, 'members', orphan.uid));
+      if (latest.exists()) throw new Error('このアカウントに会員情報があります。削除せずに運営者へ相談してください。');
+    }
+    await verifyEmptyAccount();
+    try {
+      await deleteUser(orphan);
+    } catch (err) {
+      if (err?.code !== 'auth/requires-recent-login') throw err;
+      await reauthenticateWithPopup(orphan, makeLineProvider());
+      await verifyEmptyAccount();
+      await deleteUser(orphan);
+    }
+    activeTab = 'profile';
+    $('#loginErr').textContent = '元のメールアドレスとパスワードでログインしてください。マイページからLINEを連携できます。';
+    toast('未申請のLINE認証だけを整理しました。メールでログインしてください。');
+  } catch (err) { errorBox.textContent = authError(err); }
   finally { button.disabled = false; }
 });
 $('#loginForm').addEventListener('submit', async event => {
@@ -481,7 +553,8 @@ function authError(err) {
   if (err?.code === 'auth/invalid-email') return 'メールアドレスを確認してください。';
   if (err?.code === 'permission-denied') return '会員申請の保存が拒否されました。Firestoreルールがv2.2に更新されているか確認してください。';
   if (err?.code === 'auth/popup-blocked' || err?.code === 'auth/operation-not-supported-in-this-environment') return 'LINE認証画面を開けませんでした。LINE内ブラウザーではなくSafariまたはChromeで開き、再度お試しください。';
-  if (err?.code === 'auth/popup-closed-by-user') return 'LINE認証画面を閉じたため、処理を取り消しました。';
+  if (err?.code === 'auth/requires-recent-login') return '本人確認の期限が切れました。LINEで再認証してください。';
+   if (err?.code === 'auth/popup-closed-by-user') return 'LINE認証画面を閉じたため、処理を取り消しました。';
   if (err?.code === 'auth/credential-already-in-use' || err?.code === 'auth/provider-already-linked') return 'このLINEアカウントは別の会員アカウントと連携済みです。自動統合はできません。運営者にご相談ください。';
   if (err?.code === 'auth/account-exists-with-different-credential') return 'ほかのログイン方法で登録済みの可能性があります。メールでログインしてから、マイページでLINEを連携してください。';
   if (err?.code === 'auth/unauthorized-domain') return '認証用ドメインが未登録です。運営者にお知らせください。';
@@ -512,7 +585,7 @@ $('#signupForm').addEventListener('submit', async event => {
   } catch (err) {
     $('#signupErr').textContent=authError(err);
     // 認証ユーザー作成だけ成功した場合は「申請が未登録です」から再送できる。
-    if (currentUser) { show('#signup',false); show('#notMember',true); $('#applyErr').textContent=authError(err); }
+    if (currentUser) { show('#signup',false); show('#notMember',true); show('#existingMemberRecoveryCard', isUnregisteredLineOnlyUser(currentUser)); $('#applyErr').textContent=authError(err); }
   } finally {btn.disabled=false;}
 });
 $('#applyForm').addEventListener('submit', async event => {
