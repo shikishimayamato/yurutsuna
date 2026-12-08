@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#526b41"><title>ゆるつな香川｜会員専用アプリ v3.0-dev.7</title>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#526b41"><title>ゆるつな香川｜会員専用アプリ v3.0-dev.8</title>
 <style>
 :root{font-family:system-ui,-apple-system,'Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;background:#f2f7f5;color:#18352e;font-size:15px}*{box-sizing:border-box}body{margin:0}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}a{color:#176f66}.app{max-width:1000px;margin:auto;padding:0 16px 96px}.top{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:19px 0 16px}.brand{display:flex;align-items:center;gap:11px}.logo{width:45px;height:45px;border-radius:15px;display:grid;place-items:center;background:#168a7c;color:white;font-size:23px}h1{font-size:20px;margin:0}h2{font-size:18px;margin:0 0 12px}h3{font-size:16px;margin:0 0 8px}p{line-height:1.65}.muted{color:#617c72;font-size:13px}.badge{display:inline-block;border-radius:99px;padding:5px 9px;background:#e4f2ec;color:#176c61;font-size:12px;font-weight:700}.btn{border:0;border-radius:11px;background:#148777;color:white;font-weight:700;padding:11px 15px}.btn.light{background:#e5f1ed;color:#176f66}.btn.outline{border:1px solid #bdd9ce;background:white;color:#176f66}.btn.danger{background:#fce8e6;color:#ad3530}.btn.small{padding:7px 10px;font-size:13px}.panel{background:#fff;border:1px solid #dfebe6;border-radius:17px;padding:19px;margin:0 0 17px;box-shadow:0 3px 15px #15433508}.intro{background:linear-gradient(125deg,#126f6a,#43aa8c);color:white;border-radius:19px;padding:24px;margin-bottom:18px}.intro h2{font-size:24px}.intro p{margin:7px 0 0;color:#eafbf4}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.stack{display:grid;gap:13px}.grid{display:grid;gap:13px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.field{display:grid;gap:6px}label{font-size:13px;font-weight:700}.field input,.field textarea,.field select,.filter{border:1px solid #bbd2c8;border-radius:10px;padding:11px;width:100%;background:white;color:#173a31}.field textarea{min-height:85px;resize:vertical}small{color:#62776f}.notice{border:1px solid #dfd3ad;background:#fffae9;border-radius:10px;padding:11px;font-size:13px}.err{color:#b52e2e;font-size:13px;white-space:pre-wrap}.empty{padding:30px;text-align:center;color:#637a72;border:1px dashed #b9d4cb;border-radius:13px}.nav{display:flex;gap:7px;flex-wrap:wrap;padding-bottom:17px}.nav button{border:1px solid #d1e5db;border-radius:11px;background:white;color:#28665b;font-weight:700;padding:9px 14px}.nav button.active{background:#187e74;border-color:#187e74;color:white}.event{padding:17px}.event h3{margin:5px 0 9px}.details{color:#566e65;font-size:13px;line-height:1.7}.event p{white-space:pre-wrap;margin:9px 0}.counts{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}.counts span{background:#eff7f1;border-radius:9px;padding:6px 9px;font-size:12px}.answers{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 5px}.answers button{border:1px solid #c6ddd2;background:white;color:#1d5f53;border-radius:10px;padding:8px 12px}.answers button.selected{background:#147e72;color:white;border-color:#147e72}.names{font-size:12px;color:#648078}.calendarHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.week>div{text-align:center;font-size:12px;color:#71857e;padding:8px 0}.day{border:1px solid #e3ede8;background:white;min-height:66px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:5px;padding:7px 1px;cursor:pointer}.day.muted{opacity:.34}.dot{border-radius:99px;width:6px;height:6px;background:#139b82}.count{font-size:10px;color:#188378}.hide{display:none!important}.overlay{position:fixed;inset:0;background:#172a2485;display:grid;place-items:center;padding:15px;z-index:20}.dialog{background:white;border-radius:17px;width:min(560px,100%);max-height:92vh;overflow:auto;padding:18px}.dialog-header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}.dialog-header h2{margin:0}.footer{font-size:12px;text-align:center;color:#668076;padding:16px}.pill{border-radius:99px;padding:7px 11px;background:#e6f2ed;font-size:12px;color:#22695f}.loading{background:#fff;border-radius:10px;padding:14px;margin:0 0 16px}.delete-x{border:1px solid #e7b7b4;background:#fff6f5;color:#a52d2d;width:34px;height:34px;flex:0 0 34px;border-radius:50%;font-size:22px;font-weight:700;line-height:1;display:inline-flex;align-items:center;justify-content:center}.delete-x:focus-visible{outline:3px solid #a52d2d;outline-offset:2px}.delete-x:hover{background:#ffe5e2}.delete-x:disabled{opacity:.45}.past-label{font-size:12px;color:#63756d}@media(max-width:600px){.app{padding-inline:11px}.intro{padding:18px}.panel{padding:15px}.day{min-height:54px}.event{padding:14px}}
 .member-row{display:grid;gap:9px;padding:14px;border:1px solid #e1e9e5;border-radius:13px;background:#fcfffd}.member-row .name{font-size:16px;font-weight:700}.member-meta{font-size:12px;color:#5c746a}.flag{display:inline-block;padding:4px 8px;border-radius:8px;background:#e5f0ec;font-size:12px}.flag.suspended{color:#8d6000;background:#fff0d1}.flag.removed{color:#a33636;background:#ffe8e8}.flag.admin{color:#175d84;background:#e7f2fd}.audit-row{padding:10px;border-bottom:1px solid #e8efeb;font-size:13px;line-height:1.6}.audit-row:last-child{border-bottom:0}.audit-reason{white-space:pre-wrap;color:#5a6e66}.toast{position:fixed;right:16px;bottom:16px;background:#183c34;color:white;padding:12px 15px;border-radius:10px;z-index:40;max-width:400px;box-shadow:0 4px 18px #0003}.member-actions{display:flex;gap:6px;flex-wrap:wrap}.pendingHelp{background:#f2faf6;border:1px solid #b5d9c7;padding:12px;border-radius:12px}.subtleLink{border:0;background:none;color:#136e62;text-decoration:underline;padding:7px;cursor:pointer}.member-note{font-size:13px;white-space:pre-wrap;color:#526e64;line-height:1.6}.emailText{font-size:12px;color:#667c72;word-break:break-all}
@@ -200,7 +200,7 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
-/* v3.0-dev.7: a single-row menu. Only Events has a visible text label. */
+/* v3.0-dev.8: a single-row menu. Only Events has a visible text label. */
 .nav{display:flex;flex-wrap:nowrap;align-items:stretch;gap:7px}
 .nav button{position:relative;flex:0 0 54px;min-width:0;min-height:52px;height:52px;padding:0;flex-direction:row;white-space:nowrap;overflow-wrap:normal;font-size:16px;border-radius:11px}
 .nav button[data-tab="events"]{flex:1 1 0;font-size:17px;font-weight:800;padding-inline:10px}
@@ -259,6 +259,34 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
   #account #logout{font-size:12px;padding:4px 8px}
 }
 @media(max-width:360px){#account .pill{max-width:170px}.event-card-status .badge{font-size:12px}}
+
+/* Calendar v3: selected date persists through live updates. */
+.calendar-panel{padding:15px}
+.calendarHead{display:grid;grid-template-columns:44px minmax(0,1fr) 44px;gap:8px;margin:0 0 10px}
+.calendarHead h2{text-align:center;font-size:21px;margin:0;white-space:nowrap}
+.calendarHead .btn{font-size:24px;padding:0;height:44px}
+.calendar-tools{display:flex;justify-content:space-between;align-items:center;gap:8px;margin-bottom:10px}
+.calendar-tools .btn{min-height:44px;font-size:14px}
+.calendar-switch{display:flex;align-items:center;gap:7px;min-height:44px;font-size:14px}
+.calendar-switch input{width:20px;height:20px;accent-color:var(--olive)}
+.calendar-legend{display:flex;flex-wrap:wrap;gap:8px 14px;font-size:12px;color:var(--muted);margin:0 0 7px}
+.calendar-legend span{display:inline-flex;gap:5px;align-items:center}
+.calendar-mark{display:inline-block;width:7px;height:7px;border-radius:50%;flex:none}
+.calendar-mark.own{background:#526b41}.calendar-mark.other{background:#bd9137}
+.calendar-marks{display:flex;align-items:center;gap:3px;min-height:7px}
+.week{gap:4px}
+.week .calendar-weekday{font-size:13px;font-weight:700;padding:6px 0}
+.week .weekday-0{color:#a7443e}.week .weekday-6{color:#345f94}
+.calendar-cell{position:relative;min-width:0;min-height:61px;gap:3px;padding:6px 1px;color:var(--ink);font-size:16px;border:1px solid var(--border);border-radius:8px}
+.calendar-cell .count{font-size:11px;color:var(--muted);white-space:nowrap}
+.calendar-cell.has-own{background:#edf2e6}
+.calendar-cell.is-today{border:2px solid var(--olive);padding:5px 0}
+.calendar-cell.is-selected{box-shadow:inset 0 0 0 2px var(--olive);background:#dce7d1}
+.calendar-cell.is-selected strong{font-weight:900}
+#calendarSummary{margin:10px 0 0;font-size:13px}
+.calendar-date-heading{margin:16px 0 12px}
+.calendar-day-events{min-width:0}
+@media(max-width:360px){.calendar-panel{padding:10px}.week{gap:3px}.calendar-cell{min-height:54px;font-size:14px}.calendar-cell .count{font-size:10px}.calendar-legend{font-size:11px}.calendar-switch{font-size:13px}}
 </style><link rel="manifest" href="./manifest.json">
 <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png?v=olive2">
 <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=olive2">
@@ -268,7 +296,7 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
 <meta name="mobile-web-app-capable" content="yes">
 </head><body>
 <div class="app">
-<header class="top"><div class="brand"><div class="logo"><img src="./icon-192.png?v=olive2" alt="オリーブの輪・ゆるつな香川のロゴ" width="45" height="45"></div><div><h1>ゆるつな香川</h1><div class="muted">香川県ゆるつな倶楽部・会員専用アプリ v3.0-dev.7</div></div></div><div id="account" class="row" aria-label="ログイン中の会員"></div></header>
+<header class="top"><div class="brand"><div class="logo"><img src="./icon-192.png?v=olive2" alt="オリーブの輪・ゆるつな香川のロゴ" width="45" height="45"></div><div><h1>ゆるつな香川</h1><div class="muted">香川県ゆるつな倶楽部・会員専用アプリ v3.0-dev.8</div></div></div><div id="account" class="row" aria-label="ログイン中の会員"></div></header>
 
 <div id="updateBanner" class="update-banner hide" role="status"><span>新しいバージョンがあります。入力内容を保存してから更新してください。</span><button type="button" class="btn small" id="applyPwaUpdate">更新する</button></div>
 <!-- v2.9: LINEから外部ブラウザーへ移動し、スマホに追加する案内。ホーム画面アイコンからの起動時には隠す -->
@@ -344,7 +372,12 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
 <nav class="nav" aria-label="メインメニュー"><button type="button" data-tab="events" class="active" aria-pressed="true">イベント</button><button type="button" data-tab="calendar" aria-label="カレンダー" title="カレンダー" aria-pressed="false"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h2m4 0h2m-8 3h2m4 0h2"/></svg></button><button type="button" data-tab="profile" aria-label="マイページ" title="マイページ" aria-pressed="false"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21v-2a7.5 7.5 0 0 1 15 0v2"/></svg></button><button type="button" data-tab="admin" id="adminTab" class="hide" aria-label="会員管理" title="会員管理" aria-pressed="false"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3.8 6.5v5c0 4.2 3.4 7.5 8.2 9.5 4.8-2 8.2-5.3 8.2-9.5v-5L12 3Z"/><path d="m9 12 2 2 4-4"/></svg><span id="adminPendingCount" class="nav-count hide" aria-hidden="true"></span></button></nav>
 <section id="eventsPage"><div class="row event-heading"><div><h2>イベント一覧</h2><div id="eventTotal" class="muted"></div></div><button id="newEvent" class="btn">＋ イベントを企画する</button></div>
 <div id="eventPeriods" class="event-periods" role="group" aria-label="イベントの表示期間"><button type="button" data-period="upcoming" aria-pressed="true">開催予定</button><button type="button" data-period="past" aria-pressed="false">過去</button><button type="button" data-period="cancelled" aria-pressed="false">中止</button><button type="button" data-period="all" aria-pressed="false">すべて</button></div><div class="panel event-filter"><div><label for="areaFilter">地域を選ぶ</label><select class="filter" id="areaFilter"><option value="">すべての地域</option><option>高松</option><option>東讃</option><option>中讃</option><option>西讃</option><option>島しょ部</option><option>その他</option></select></div><div><label for="keyword">キーワード</label><input class="filter" id="keyword" placeholder="例：カラオケ、島めぐり"></div></div><div id="eventsList" class="stack"></div></section>
-<section id="calendarPage" class="hide"><div class="panel"><div class="calendarHead"><button class="btn outline small" id="prevMonth">‹ 前月</button><h2 id="monthName"></h2><button class="btn outline small" id="nextMonth">次月 ›</button></div><div class="week" id="calDays"></div><div id="dayEvents" style="margin-top:14px"></div></div></section>
+<section id="calendarPage" class="hide">
+<div class="panel calendar-panel"><div class="calendarHead"><button type="button" class="btn outline small" id="prevMonth" aria-label="前月">‹</button><h2 id="monthName" aria-live="polite"></h2><button type="button" class="btn outline small" id="nextMonth" aria-label="翌月">›</button></div>
+<div class="calendar-tools"><button type="button" id="calendarToday" class="btn outline small">今日</button><label class="calendar-switch"><input type="checkbox" id="calendarMine">自分の予定のみ</label></div>
+<div class="calendar-legend"><span><i class="calendar-mark own"></i>参加予定</span><span><i class="calendar-mark other"></i>その他の企画</span></div>
+<div class="week" id="calDays" aria-label="月間カレンダー"></div><p id="calendarSummary" class="muted" role="status"></p></div>
+<div id="dayEvents" class="calendar-day-events"></div></section>
 <section id="profilePage" class="hide"><div class="panel profile-top"><h2>マイページ</h2><p><strong id="profileName"></strong></p><p class="muted" id="profileEmail"></p></div>
 <div id="myEventSummary" class="my-event-summary">
   <section class="panel my-event-panel"><div class="my-section-heading"><h3>参加予定</h3><span id="myUpcomingCount" class="my-count">0</span></div><div id="myUpcomingList"></div></section>
@@ -379,7 +412,7 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
   <div class="panel"><div class="row"><h2>管理操作の履歴</h2><span class="muted">直近50件</span></div><div id="auditList" class="stack"></div></div>
 </section>
 </div>
-<footer class="footer">ゆるつな香川｜会員専用イベント管理アプリ v3.0-dev.7</footer>
+<footer class="footer">ゆるつな香川｜会員専用イベント管理アプリ v3.0-dev.8</footer>
 </div>
 <div id="eventOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"><div class="dialog"><div class="dialog-header"><h2 id="dialogTitle">イベントを企画する</h2><button class="btn light small" id="closeEvent">閉じる ✕</button></div><form id="eventForm" class="stack"><p id="eventDraftStatus" class="muted hide" role="status" aria-live="polite"></p><input id="eventId" type="hidden"><div class="field"><label for="title">イベント名 *</label><input id="title" required maxlength="90" placeholder="例：高松カラオケ会"></div><div class="grid"><div class="field"><label for="eventDate">開催日 *</label><input id="eventDate" type="date" required></div><div class="field"><label for="eventTime">開始時刻 *</label><input id="eventTime" type="time" required value="14:00"></div></div><div class="grid"><div class="field"><label for="area">地域 *</label><select id="area" required><option>高松</option><option>東讃</option><option>中讃</option><option>西讃</option><option>島しょ部</option><option>その他</option></select></div><div class="field"><label for="place">会場・集合場所 *</label><input id="place" required maxlength="120"></div></div><div class="grid"><div class="field"><label for="minimum">最低催行人数（人）</label><input id="minimum" type="number" min="1" max="100" value="3" required></div><div class="field"><label for="capacity">定員（0＝制限なし）</label><input id="capacity" type="number" min="0" max="200" value="0" required></div></div><div class="field"><label for="details">内容・参加費・注意事項</label><textarea id="details" maxlength="1200" placeholder="途中参加可、参加費は各自負担など"></textarea></div><p class="err" id="saveErr" role="alert"></p><button class="btn" id="submitEvent" type="submit">イベントを保存する</button><button class="btn outline hide" id="discardEventDraft" type="button">入力を取り消す</button></form></div></div>
 <div id="manageOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="manageTitle">
@@ -424,7 +457,8 @@ let auth, db, currentUser = null, member = null;
 let events = [], rsvps = [], members = [], adminLogs = [];
 let identityUnsub = null, dataUnsubs = [], adminUnsubs = [];
 let dataStarted = false, adminStarted = false, memberReady = false;
-let activeTab = 'events', month = new Date(), selectedManage = null;
+let activeTab = 'events', selectedManage = null;
+let calendarMonth=todayInJapan().slice(0,7),calendarSelected=todayInJapan(),calendarMine=false;
 let authGeneration = 0;
 let eventPeriod='upcoming';
 const rsvpPending=new Map();
@@ -456,6 +490,7 @@ function clearData() {
   adminUnsubs.forEach(fn => fn()); adminUnsubs = []; adminStarted = false;
   events = []; rsvps = []; members = []; adminLogs = [];
   rsvpPending.clear(); eventPeriod='upcoming'; eventDataReady=false; rsvpDataReady=false;
+  calendarMonth=todayInJapan().slice(0,7);calendarSelected=todayInJapan();calendarMine=false;$('#calendarMine').checked=false;$('#calendarSummary').textContent='';
   for(const id of ['myUpcomingList','myMaybeList','myHostedList','myHistoryList']) $('#'+id).textContent='';
   for(const id of ['myUpcomingCount','myMaybeCount','myHostedCount','myHistoryCount']) $('#'+id).textContent='—';
   selectedManage = null;
@@ -964,23 +999,59 @@ function render() {
   if(activeTab==='profile')renderMyEvents();
   if(activeTab==='admin')renderAdmin();
 }
-function renderCalendar() {
-  if (!isActive()) return;
-  const y=month.getFullYear(), m=month.getMonth();
-  $('#monthName').textContent=`${y}年${m+1}月`;
-  const start=new Date(y,m,1).getDay(), max=new Date(y,m+1,0).getDate();
-  let items=['日','月','火','水','木','金','土'].map(w => `<div>${w}</div>`).join('');
-  for(let i=0;i<start;i++) items+='<div></div>';
-  for(let d=1; d<=max;d++) {
-    const date=`${y}-${String(m+1).padStart(2,'0')}-${String(d).padStart(2,'0')}`;
-    const n=events.filter(ev => ev.date === date && ev.status !== 'cancelled').length;
-    items+=`<button class="day" data-day="${date}"><strong>${d}</strong>${n ? `<span class="dot"></span><span class="count">${n}件</span>` : ''}</button>`;
+function calendarMonthInfo(value){
+  const [y,m]=value.split('-').map(Number);
+  return {year:y,month:m,start:new Date(Date.UTC(y,m-1,1)).getUTCDay(),days:new Date(Date.UTC(y,m,0)).getUTCDate()};
+}
+function moveCalendarMonth(value,offset){
+  const [y,m]=value.split('-').map(Number);
+  return new Date(Date.UTC(y,m-1+offset,1)).toISOString().slice(0,7);
+}
+function calendarIndex(allEvents,allRsvps,uid,mine){
+  const yes=new Set(allRsvps.filter(r=>r.uid===uid&&r.status==='yes').map(r=>r.eventId));
+  const map=new Map();
+  for(const ev of allEvents){
+    if(ev.status==='cancelled'||typeof ev.date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(ev.date))continue;
+    const own=yes.has(ev.id);
+    if(mine&&!own&&ev.organizerId!==uid)continue;
+    if(!map.has(ev.date))map.set(ev.date,{all:[],own:0});
+    const entry=map.get(ev.date);entry.all.push(ev);if(own)entry.own++;
+  }
+  return map;
+}
+function renderCalendar(){
+  if(!isActive())return;
+  const today=todayInJapan(),{year,month,start,days}=calendarMonthInfo(calendarMonth);
+  $('#monthName').textContent=year+'年'+month+'月';
+  $('#calendarMine').checked=calendarMine;
+  const map=calendarIndex(events,rsvps,currentUser.uid,calendarMine);
+  let items=['日','月','火','水','木','金','土'].map((w,i)=>'<div class="calendar-weekday weekday-'+i+'">'+w+'</div>').join('');
+  for(let i=0;i<start;i++)items+='<div class="calendar-blank" aria-hidden="true"></div>';
+  let total=0,ownTotal=0;
+  for(let d=1;d<=days;d++){
+    const date=calendarMonth+'-'+String(d).padStart(2,'0'),entry=map.get(date),n=entry?.all.length||0,own=entry?.own||0;
+    total+=n;ownTotal+=own;
+    const weekday=(start+d-1)%7,selected=date===calendarSelected;
+    const label=dateJP(date)+(date===today?'、今日':'')+(n?'、企画'+n+'件'+(own?'、参加回答'+own+'件':''):'');
+    items+='<button type="button" class="day calendar-cell weekday-'+weekday+(date===today?' is-today':'')+(selected?' is-selected':'')+(own?' has-own':'')+'" data-day="'+date+'" aria-pressed="'+selected+'"'+(date===today?' aria-current="date"':'')+' aria-label="'+esc(label)+'"><strong>'+d+'</strong>'+(n?'<span class="calendar-marks">'+(own?'<i class="calendar-mark own"></i>':'')+(n>own?'<i class="calendar-mark other"></i>':'')+'</span><span class="count">'+n+'件</span>':'')+'</button>';
   }
   $('#calDays').innerHTML=items;
-  $('#dayEvents').innerHTML='<div class="muted">日付を選ぶと、その日のイベントが表示されます。</div>';
+  $('#calendarSummary').textContent=!eventDataReady||(calendarMine&&!rsvpDataReady)?'イベントを確認中…':'今月 '+total+'件'+(rsvpDataReady?' ／ 参加回答 '+ownTotal+'件':'');
+  const daily=map.get(calendarSelected)?.all||[];
+  const cancelled=events.filter(ev=>ev.date===calendarSelected&&ev.status==='cancelled'&&(!calendarMine||ev.organizerId===currentUser.uid||answer(ev.id)==='yes'));
+  const all=[...daily,...cancelled].sort(compareEventTime);
+  $('#dayEvents').innerHTML='<h3 class="calendar-date-heading">'+esc(dateJP(calendarSelected))+'のイベント</h3>'+(!eventDataReady||(calendarMine&&!rsvpDataReady)?'<div class="empty">確認中…</div>':all.length?'<div class="stack">'+all.map(displayEvent).join('')+'</div>':'<div class="empty">この日のイベントはありません。</div>');
 }
-$('#prevMonth').addEventListener('click', () => {month=new Date(month.getFullYear(),month.getMonth()-1,1); renderCalendar();});
-$('#nextMonth').addEventListener('click', () => {month=new Date(month.getFullYear(),month.getMonth()+1,1); renderCalendar();});
+function changeCalendarMonth(offset){
+  calendarMonth=moveCalendarMonth(calendarMonth,offset);
+  const today=todayInJapan();
+  calendarSelected=calendarMonth===today.slice(0,7)?today:calendarMonth+'-01';
+  renderCalendar();
+}
+$('#prevMonth').addEventListener('click',()=>changeCalendarMonth(-1));
+$('#nextMonth').addEventListener('click',()=>changeCalendarMonth(1));
+$('#calendarToday').addEventListener('click',()=>{calendarSelected=todayInJapan();calendarMonth=calendarSelected.slice(0,7);renderCalendar();});
+$('#calendarMine').addEventListener('change',()=>{calendarMine=$('#calendarMine').checked;renderCalendar();});
 // Keep unsaved input in memory, scoped to the current account and event.
 const eventFields = ['title','eventDate','eventTime','place','area','minimum','capacity','details'];
 function readEventFields() { return Object.fromEntries(eventFields.map(id=>[id,$('#'+id).value])); }
@@ -1231,7 +1302,7 @@ function attachClick(event) {
   if (d.edit) {const ev=events.find(e=>e.id===d.edit);if(ev)openEventDialog(ev);}
   if (d.cancel) {const ev=events.find(e=>e.id===d.cancel);if(ev&&(ev.organizerId===currentUser.uid||isAdmin())&&confirm('このイベントを中止しますか？'))updateDoc(doc(db,'events',ev.id),{status:'cancelled',updatedAt:serverTimestamp()}).catch(err=>alert(errorText(err)));}
   if (d.share) {const ev=events.find(e=>e.id===d.share);if(ev)share(ev);}
-  if (d.day) {const daily=events.filter(e=>e.date===d.day).sort((a,b)=>a.time.localeCompare(b.time));$('#dayEvents').innerHTML=`<h3>${dateJP(d.day)}のイベント</h3>`+(daily.length?daily.map(displayEvent).join(''):'<div class="muted">この日のイベントはありません。</div>');}
+  if (d.day && /^\d{4}-\d{2}-\d{2}$/.test(d.day) && d.day.slice(0,7)===calendarMonth) {calendarSelected=d.day;renderCalendar();return;}
 }
 document.addEventListener('click',attachClick);
 
