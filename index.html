@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#526b41"><title>ゆるつな香川｜会員専用アプリ v3.0-dev.10</title>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#526b41"><title>ゆるつな香川｜会員専用アプリ v3.0</title>
 <style>
 :root{font-family:system-ui,-apple-system,'Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;background:#f2f7f5;color:#18352e;font-size:15px}*{box-sizing:border-box}body{margin:0}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}a{color:#176f66}.app{max-width:1000px;margin:auto;padding:0 16px 96px}.top{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:19px 0 16px}.brand{display:flex;align-items:center;gap:11px}.logo{width:45px;height:45px;border-radius:15px;display:grid;place-items:center;background:#168a7c;color:white;font-size:23px}h1{font-size:20px;margin:0}h2{font-size:18px;margin:0 0 12px}h3{font-size:16px;margin:0 0 8px}p{line-height:1.65}.muted{color:#617c72;font-size:13px}.badge{display:inline-block;border-radius:99px;padding:5px 9px;background:#e4f2ec;color:#176c61;font-size:12px;font-weight:700}.btn{border:0;border-radius:11px;background:#148777;color:white;font-weight:700;padding:11px 15px}.btn.light{background:#e5f1ed;color:#176f66}.btn.outline{border:1px solid #bdd9ce;background:white;color:#176f66}.btn.danger{background:#fce8e6;color:#ad3530}.btn.small{padding:7px 10px;font-size:13px}.panel{background:#fff;border:1px solid #dfebe6;border-radius:17px;padding:19px;margin:0 0 17px;box-shadow:0 3px 15px #15433508}.intro{background:linear-gradient(125deg,#126f6a,#43aa8c);color:white;border-radius:19px;padding:24px;margin-bottom:18px}.intro h2{font-size:24px}.intro p{margin:7px 0 0;color:#eafbf4}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.stack{display:grid;gap:13px}.grid{display:grid;gap:13px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.field{display:grid;gap:6px}label{font-size:13px;font-weight:700}.field input,.field textarea,.field select,.filter{border:1px solid #bbd2c8;border-radius:10px;padding:11px;width:100%;background:white;color:#173a31}.field textarea{min-height:85px;resize:vertical}small{color:#62776f}.notice{border:1px solid #dfd3ad;background:#fffae9;border-radius:10px;padding:11px;font-size:13px}.err{color:#b52e2e;font-size:13px;white-space:pre-wrap}.empty{padding:30px;text-align:center;color:#637a72;border:1px dashed #b9d4cb;border-radius:13px}.nav{display:flex;gap:7px;flex-wrap:wrap;padding-bottom:17px}.nav button{border:1px solid #d1e5db;border-radius:11px;background:white;color:#28665b;font-weight:700;padding:9px 14px}.nav button.active{background:#187e74;border-color:#187e74;color:white}.event{padding:17px}.event h3{margin:5px 0 9px}.details{color:#566e65;font-size:13px;line-height:1.7}.event p{white-space:pre-wrap;margin:9px 0}.counts{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}.counts span{background:#eff7f1;border-radius:9px;padding:6px 9px;font-size:12px}.answers{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 5px}.answers button{border:1px solid #c6ddd2;background:white;color:#1d5f53;border-radius:10px;padding:8px 12px}.answers button.selected{background:#147e72;color:white;border-color:#147e72}.names{font-size:12px;color:#648078}.calendarHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.week>div{text-align:center;font-size:12px;color:#71857e;padding:8px 0}.day{border:1px solid #e3ede8;background:white;min-height:66px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:5px;padding:7px 1px;cursor:pointer}.day.muted{opacity:.34}.dot{border-radius:99px;width:6px;height:6px;background:#139b82}.count{font-size:10px;color:#188378}.hide{display:none!important}.overlay{position:fixed;inset:0;background:#172a2485;display:grid;place-items:center;padding:15px;z-index:20}.dialog{background:white;border-radius:17px;width:min(560px,100%);max-height:92vh;overflow:auto;padding:18px}.dialog-header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}.dialog-header h2{margin:0}.footer{font-size:12px;text-align:center;color:#668076;padding:16px}.pill{border-radius:99px;padding:7px 11px;background:#e6f2ed;font-size:12px;color:#22695f}.loading{background:#fff;border-radius:10px;padding:14px;margin:0 0 16px}.delete-x{border:1px solid #e7b7b4;background:#fff6f5;color:#a52d2d;width:34px;height:34px;flex:0 0 34px;border-radius:50%;font-size:22px;font-weight:700;line-height:1;display:inline-flex;align-items:center;justify-content:center}.delete-x:focus-visible{outline:3px solid #a52d2d;outline-offset:2px}.delete-x:hover{background:#ffe5e2}.delete-x:disabled{opacity:.45}.past-label{font-size:12px;color:#63756d}@media(max-width:600px){.app{padding-inline:11px}.intro{padding:18px}.panel{padding:15px}.day{min-height:54px}.event{padding:14px}}
 .member-row{display:grid;gap:9px;padding:14px;border:1px solid #e1e9e5;border-radius:13px;background:#fcfffd}.member-row .name{font-size:16px;font-weight:700}.member-meta{font-size:12px;color:#5c746a}.flag{display:inline-block;padding:4px 8px;border-radius:8px;background:#e5f0ec;font-size:12px}.flag.suspended{color:#8d6000;background:#fff0d1}.flag.removed{color:#a33636;background:#ffe8e8}.flag.admin{color:#175d84;background:#e7f2fd}.audit-row{padding:10px;border-bottom:1px solid #e8efeb;font-size:13px;line-height:1.6}.audit-row:last-child{border-bottom:0}.audit-reason{white-space:pre-wrap;color:#5a6e66}.toast{position:fixed;right:16px;bottom:16px;background:#183c34;color:white;padding:12px 15px;border-radius:10px;z-index:40;max-width:400px;box-shadow:0 4px 18px #0003}.member-actions{display:flex;gap:6px;flex-wrap:wrap}.pendingHelp{background:#f2faf6;border:1px solid #b5d9c7;padding:12px;border-radius:12px}.subtleLink{border:0;background:none;color:#136e62;text-decoration:underline;padding:7px;cursor:pointer}.member-note{font-size:13px;white-space:pre-wrap;color:#526e64;line-height:1.6}.emailText{font-size:12px;color:#667c72;word-break:break-all}
@@ -200,7 +200,7 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
-/* v3.0-dev.10: a single-row menu. Only Events has a visible text label. */
+/* v3.0: a single-row menu. Only Events has a visible text label. */
 .nav{display:flex;flex-wrap:nowrap;align-items:stretch;gap:7px}
 .nav button{position:relative;flex:0 0 54px;min-width:0;min-height:52px;height:52px;padding:0;flex-direction:row;white-space:nowrap;overflow-wrap:normal;font-size:16px;border-radius:11px}
 .nav button[data-tab="events"]{flex:1 1 0;font-size:17px;font-weight:800;padding-inline:10px}
@@ -302,6 +302,8 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
 #reportForm textarea{min-height:155px;line-height:1.65}
 #reportForm .muted{margin:0;font-size:14px}
 #reportError:empty{display:none}
+
+#deleteError:empty{display:none}#deleteEventName{font-weight:750;overflow-wrap:anywhere;margin:0}#deleteOverlay .notice{margin:0}
 </style><link rel="manifest" href="./manifest.json">
 <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png?v=olive2">
 <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=olive2">
@@ -311,7 +313,7 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
 <meta name="mobile-web-app-capable" content="yes">
 </head><body>
 <div class="app">
-<header class="top"><div class="brand"><div class="logo"><img src="./icon-192.png?v=olive2" alt="オリーブの輪・ゆるつな香川のロゴ" width="45" height="45"></div><div><h1>ゆるつな香川</h1><div class="muted">香川県ゆるつな倶楽部・会員専用アプリ v3.0-dev.10</div></div></div><div id="account" class="row" aria-label="ログイン中の会員"></div></header>
+<header class="top"><div class="brand"><div class="logo"><img src="./icon-192.png?v=olive2" alt="オリーブの輪・ゆるつな香川のロゴ" width="45" height="45"></div><div><h1>ゆるつな香川</h1><div class="muted">香川県ゆるつな倶楽部・会員専用アプリ v3.0</div></div></div><div id="account" class="row" aria-label="ログイン中の会員"></div></header>
 
 <div id="updateBanner" class="update-banner hide" role="status"><span>新しいバージョンがあります。入力内容を保存してから更新してください。</span><button type="button" class="btn small" id="applyPwaUpdate">更新する</button></div>
 <!-- v2.9: LINEから外部ブラウザーへ移動し、スマホに追加する案内。ホーム画面アイコンからの起動時には隠す -->
@@ -427,11 +429,12 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
   <div class="panel"><div class="row"><h2>管理操作の履歴</h2><span class="muted">直近50件</span></div><div id="auditList" class="stack"></div></div>
 </section>
 </div>
-<footer class="footer">ゆるつな香川｜会員専用イベント管理アプリ v3.0-dev.10</footer>
+<footer class="footer">ゆるつな香川｜会員専用イベント管理アプリ v3.0</footer>
 </div>
 <div id="eventOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"><div class="dialog"><div class="dialog-header"><h2 id="dialogTitle">イベントを企画する</h2><button class="btn light small" id="closeEvent">閉じる ✕</button></div><form id="eventForm" class="stack"><p id="eventDraftStatus" class="muted hide" role="status" aria-live="polite"></p><input id="eventId" type="hidden"><div class="field"><label for="title">イベント名 *</label><input id="title" required maxlength="90" placeholder="例：高松カラオケ会"></div><div class="grid"><div class="field"><label for="eventDate">開催日 *</label><input id="eventDate" type="date" required></div><div class="field"><label for="eventTime">開始時刻 *</label><input id="eventTime" type="time" required value="14:00"></div></div><div class="grid"><div class="field"><label for="area">地域 *</label><select id="area" required><option>高松</option><option>東讃</option><option>中讃</option><option>西讃</option><option>島しょ部</option><option>その他</option></select></div><div class="field"><label for="place">会場・集合場所 *</label><input id="place" required maxlength="120"></div></div><div class="grid"><div class="field"><label for="minimum">最低催行人数（人）</label><input id="minimum" type="number" min="1" max="100" value="3" required></div><div class="field"><label for="capacity">定員（0＝制限なし）</label><input id="capacity" type="number" min="0" max="200" value="0" required></div></div><div class="field"><label for="details">内容・参加費・注意事項</label><textarea id="details" maxlength="1200" placeholder="途中参加可、参加費は各自負担など"></textarea></div><p class="err" id="saveErr" role="alert"></p><button class="btn" id="submitEvent" type="submit">イベントを保存する</button><button class="btn outline hide" id="discardEventDraft" type="button">入力を取り消す</button></form></div></div>
 <div id="reportOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="reportTitle"><div class="dialog"><div class="dialog-header"><h2 id="reportTitle">活動報告を作る</h2><button type="button" id="closeReport" class="btn light small">閉じる</button></div><div id="reportEventName" class="report-event-name"></div><form id="reportForm" class="stack"><div class="field"><label for="reportAttendance">実際の参加人数（任意）</label><input id="reportAttendance" type="number" min="0" max="999" step="1" inputmode="numeric" placeholder="例：7"><span class="muted">参加回答数とは別に、実際の人数を入力してください。</span></div><div class="field"><label for="reportBody">活動内容・感想</label><textarea id="reportBody" required maxlength="1200" rows="6" placeholder="どんな活動をしたか、楽しかったこと、次回への一言など"></textarea></div><p class="muted">報告文はLINE等に共有できます。参加者の氏名や写真は本人の同意なく共有しないでください。アプリ内には保存されません。</p><p id="reportError" class="err" role="alert"></p><button type="submit" class="btn">報告文を確認する</button><button type="button" id="discardReport" class="btn outline">入力を取り消す</button></form></div></div>
 <div id="shareOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="shareTitle"><div class="dialog"><div class="dialog-header"><h2 id="shareTitle">イベントを案内する</h2><button type="button" id="closeShare" class="btn light small">閉じる</button></div><p id="shareHint" class="muted">案内文とイベント専用リンクです。送信先はご自身で選んでください。</p><label id="shareTextLabel" for="shareText">案内文</label><textarea id="shareText" readonly rows="8"></textarea><div class="share-actions"><a id="shareLine" class="btn line" target="_blank" rel="noopener noreferrer">LINEで送る</a><button type="button" id="copyShare" class="btn outline">案内文をコピー</button><button type="button" id="copyShareLink" class="btn outline">リンクだけコピー</button><button type="button" id="editSharedReport" class="btn outline hide">報告文を編集する</button></div><p id="shareResult" class="muted" role="status" aria-live="polite"></p></div></div>
+<div id="deleteOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="deleteTitle"><div class="dialog"><div class="dialog-header"><h2 id="deleteTitle">イベントの完全削除</h2><button type="button" id="closeDelete" class="btn light small">閉じる</button></div><form id="deleteForm" class="stack"><p id="deleteEventName"></p><p class="notice">イベントと全参加回答を削除します。元に戻せません。今後開催する企画を削除する場合は、参加者への連絡を別途行ってください。</p><div class="field"><label for="deleteConfirmText">実行するには「削除」と入力してください。</label><input id="deleteConfirmText" autocomplete="off" required></div><p class="err" id="deleteError" role="alert"></p><div class="row"><button type="button" id="cancelDelete" class="btn outline">キャンセル</button><button type="submit" id="confirmDelete" class="btn danger">完全削除する</button></div></form></div></div>
 <div id="manageOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="manageTitle">
   <div class="dialog">
     <div class="dialog-header"><h2 id="manageTitle">会員管理</h2><button id="closeManage" class="btn light small">閉じる ✕</button></div>
@@ -482,6 +485,7 @@ let authGeneration = 0;
 let eventPeriod='upcoming';
 const rsvpPending=new Map();
 let eventDataReady=false,rsvpDataReady=false;
+let manageSaving=null,deleteTarget=null,deleteSaving=null;
 let eventDrafts = new Map(), eventEditor = null, eventSaving = null;
 let identityTimer = null;
 function stopIdentityTimer() { if (identityTimer !== null) clearTimeout(identityTimer); identityTimer = null; }
@@ -513,10 +517,12 @@ function clearData() {
   calendarMonth=todayInJapan().slice(0,7);calendarSelected=todayInJapan();calendarMine=false;$('#calendarMine').checked=false;$('#calendarSummary').textContent='';
   for(const id of ['myUpcomingList','myMaybeList','myHostedList','myHistoryList']) $('#'+id).textContent='';
   for(const id of ['myUpcomingCount','myMaybeCount','myHostedCount','myHistoryCount']) $('#'+id).textContent='—';
-  selectedManage = null;
+  selectedManage = null;manageSaving=null;resetManageControls();resetDeleteSession();
+  document.querySelector('.toast')?.remove();
   resetEventEditorSession();
   for (const id of ['eventsList','dayEvents','calDays','memberList','auditList','profileName','profileEmail','eventTotal','memberTotal']) $('#'+id).textContent = '';
   $('#profileEditName').value = '';
+  for(const id of ['password','signupPassword','signupPasswordConfirm'])$('#'+id).value='';
   if (activeTab === 'admin') activeTab = 'events';
   show('#manageOverlay', false); show('#eventOverlay', false);
   $('#account').textContent = '';
@@ -541,18 +547,27 @@ function stopAccess(status) {
     ? '会員資格が取り消されているため、イベントの閲覧や投稿はできません。'
     : status === 'rejected' ? '申請内容についてはLINEグループの運営者に直接お問い合わせください。' : '現在、イベントの閲覧・投稿・参加登録はできません。';
 }
+function subscriptionFailed(error,generation,adminOnly=false){
+  if(generation!==authGeneration||!isActive()||(adminOnly&&!isAdmin()))return;
+  ++authGeneration;
+  clearSession();show('#status',false);
+  $('#authRetryError').textContent='データを取得できませんでした。'+errorText(error);
+  show('#authRetryPanel',true);
+}
 function subscribeActiveData() {
   if (dataStarted) return;
   dataStarted = true;
   const generation = authGeneration;
   dataUnsubs.push(onSnapshot(collection(db, 'events'), {includeMetadataChanges:true}, snap => {
     if (generation !== authGeneration || !isActive()) return;
+    if(!eventsServerReady&&snap.metadata.fromCache)return;
     events = snap.docs.map(d => ({...d.data(), id:d.id})); eventDataReady=true; if(!snap.metadata.fromCache)eventsServerReady=true; render();
-  }, err => message(errorText(err))));
-  dataUnsubs.push(onSnapshot(collection(db, 'rsvps'), snap => {
+  }, err => subscriptionFailed(err,generation)));
+  dataUnsubs.push(onSnapshot(collection(db, 'rsvps'), {includeMetadataChanges:true}, snap => {
     if (generation !== authGeneration || !isActive()) return;
+    if(!rsvpDataReady&&snap.metadata.fromCache)return;
     rsvps = snap.docs.map(d => ({...d.data(), id:d.id})); rsvpDataReady=true; render();
-  }, err => message(errorText(err))));
+  }, err => subscriptionFailed(err,generation)));
 }
 function subscribeAdminData() {
   if (adminStarted || !isAdmin()) return;
@@ -561,12 +576,12 @@ function subscribeAdminData() {
   adminUnsubs.push(onSnapshot(collection(db, 'members'), snap => {
     if (generation !== authGeneration || !isAdmin()) return;
     members = snap.docs.map(d => ({...d.data(), uid:d.id})); renderAdmin();
-  }, err => message(errorText(err))));
+  }, err => subscriptionFailed(err,generation,true)));
   // SDKの query + limit を使い、直近50件の監査履歴を取得。
   adminUnsubs.push(onSnapshot(query(collection(db, 'adminLogs'), orderBy('createdAt', 'desc'), limit(50)), snap => {
     if (generation !== authGeneration || !isAdmin()) return;
     adminLogs = snap.docs.map(d => ({...d.data(), id:d.id})); renderAdmin();
-  }, err => message(errorText(err))));
+  }, err => subscriptionFailed(err,generation,true)));
 }
 function stopAdminData() {
   adminUnsubs.forEach(fn => fn()); adminUnsubs = []; adminStarted = false;
@@ -574,7 +589,7 @@ function stopAdminData() {
   $('#memberList').textContent = ''; $('#auditList').textContent = ''; $('#memberTotal').textContent = '';
   $('#adminPendingCount').textContent = ''; show('#adminPendingCount',false);
   $('#adminTab').setAttribute('aria-label','会員管理'); $('#adminTab').title='会員管理';
-  selectedManage = null; show('#manageOverlay', false);
+  selectedManage = null;manageSaving=null;resetManageControls();show('#manageOverlay', false);
   if (activeTab === 'admin') activeTab = 'events';
 }
 function refreshProfileName() {
@@ -928,7 +943,7 @@ $('#memberFilter').addEventListener('change', renderAdmin);
 $('#memberSearch').addEventListener('input', renderAdmin);
 
 function dateJP(date) {
-  if (!date) return '日付未定';
+  if (typeof date!=='string'||!/^\d{4}-\d{2}-\d{2}$/.test(date)) return '日付未定';
   const a = date.split('-'); return `${a[0]}年${Number(a[1])}月${Number(a[2])}日`;
 }
 function count(id, stat) { return rsvps.filter(r => r.eventId === id && r.status === stat).length; }
@@ -941,21 +956,22 @@ function displayEvent(ev) {
   const my=answer(ev.id), isOwner=ev.organizerId === currentUser.uid || isAdmin();
   const allowed=ev.status !== 'cancelled' && !isPastEvent(ev);
   const saving=rsvpPending.has(ev.id);
+  const past=isPastEvent(ev),countsReady=rsvpDataReady;
   const reportAllowed=canReportEvent(ev,currentUser.uid,isAdmin(),todayInJapan());
   const names=rsvps.filter(r => r.eventId === ev.id && r.status === 'yes').map(r => esc(r.name || '参加希望')).join('、');
   const full = ev.capacity > 0 && yes >= ev.capacity;
   return `<article class="panel event" data-event-card="${esc(ev.id)}">
-    <div class="event-card-head"><div class="event-card-meta"><div class="event-card-status"><span class="badge">${ev.status === 'cancelled' ? '中止' : yes >= ev.minimum ? '最低人数に到達' : '参加者募集中'} ／ ${esc(ev.area)}</span>${isPastEvent(ev) ? '<span class="past-label">過去のイベント</span>' : ''}</div><span class="muted event-organizer">主催：${esc(ev.organizerName)}</span></div>${isOwner ? `<button type="button" class="delete-x" data-delete-event="${esc(ev.id)}" title="このイベントを完全削除（開催日に関係なく）" aria-label="${esc(ev.title)}を完全削除">×</button>` : ''}</div>
+    <div class="event-card-head"><div class="event-card-meta"><div class="event-card-status"><span class="badge">${ev.status === 'cancelled' ? '中止' : past ? '開催日経過' : !countsReady ? '参加状況確認中' : yes >= ev.minimum ? '最低人数に到達' : '参加者募集中'} ／ ${esc(ev.area)}</span></div><span class="muted event-organizer">主催：${esc(ev.organizerName)}</span></div>${isOwner ? `<button type="button" class="delete-x" data-delete-event="${esc(ev.id)}" title="このイベントを完全削除（開催日に関係なく）" aria-label="${esc(ev.title)}を完全削除" ${deleteSaving?.id===ev.id?'disabled':''}>×</button>` : ''}</div>
     <h3>${esc(ev.title)}</h3><div class="details">📅 ${esc(dateJP(ev.date))} ${esc(ev.time)}　📍 ${esc(ev.place)}</div>
     ${ev.details ? `<p>${esc(ev.details)}</p>` : ''}
-    <div class="counts"><span>🙋 参加 ${yes}名</span><span>🤔 検討中 ${maybe}名</span><span>— 不参加 ${no}名</span><span>最低催行 ${esc(ev.minimum)}名</span>${ev.capacity ? `<span>定員 ${esc(ev.capacity)}名</span>` : ''}</div>
-    ${names ? `<p class="names">参加予定：${names}</p>` : ''}
+    <div class="counts">${countsReady?`<span>🙋 参加 ${yes}名</span><span>🤔 検討中 ${maybe}名</span><span>— 不参加 ${no}名</span>`:'<span>参加人数確認中…</span>'}<span>最低催行 ${esc(ev.minimum)}名</span>${ev.capacity ? `<span>定員 ${esc(ev.capacity)}名</span>` : ''}</div>
+    ${countsReady&&names ? `<p class="names">参加回答：${names}</p>` : ''}
     ${allowed ? `<div class="answers">
-      <button type="button" data-rsvp="${esc(ev.id)}" data-answer="yes" class="${my === 'yes' ? 'selected' : ''}" ${saving || (full && my !== 'yes') ? 'disabled' : ''} aria-pressed="${my === 'yes'}">参加する</button>
-      <button data-rsvp="${esc(ev.id)}" data-answer="maybe" class="${my === 'maybe' ? 'selected' : ''}" ${saving ? 'disabled' : ''} aria-pressed="${my === 'maybe'}">検討中</button>
-      <button data-rsvp="${esc(ev.id)}" data-answer="no" class="${my === 'no' ? 'selected' : ''}" ${saving ? 'disabled' : ''} aria-pressed="${my === 'no'}">不参加</button></div>` : ''}
+      <button type="button" data-rsvp="${esc(ev.id)}" data-answer="yes" class="${my === 'yes' ? 'selected' : ''}" ${!countsReady || saving || (full && my !== 'yes') ? 'disabled' : ''} aria-pressed="${my === 'yes'}">参加する</button>
+      <button data-rsvp="${esc(ev.id)}" data-answer="maybe" class="${my === 'maybe' ? 'selected' : ''}" ${!countsReady || saving ? 'disabled' : ''} aria-pressed="${my === 'maybe'}">検討中</button>
+      <button data-rsvp="${esc(ev.id)}" data-answer="no" class="${my === 'no' ? 'selected' : ''}" ${!countsReady || saving ? 'disabled' : ''} aria-pressed="${my === 'no'}">不参加</button></div>` : ''}
     <div class="row" style="margin-top:12px">
-      ${isOwner ? `<div class="row"><button class="btn outline small" data-edit="${esc(ev.id)}">企画を編集</button>${ev.status !== 'cancelled' ? `<button class="btn danger small" data-cancel="${esc(ev.id)}">開催を中止する</button>` : ''}</div>` : '<span></span>'}
+      ${isOwner ? `<div class="row"><button class="btn outline small" data-edit="${esc(ev.id)}">企画を編集</button>${ev.status !== 'cancelled' && !past ? `<button class="btn danger small" data-cancel="${esc(ev.id)}">開催を中止する</button>` : ''}</div>` : '<span></span>'}
       ${reportAllowed ? `<button type="button" class="btn outline small" data-report="${esc(ev.id)}">活動報告を作る</button>` : ''}
       <button class="btn light small" data-share="${esc(ev.id)}">LINEで案内</button>
     </div></article>`;
@@ -1175,12 +1191,12 @@ function refreshRsvpButtons(id){
   const ev=events.find(e=>e.id===id);
   for(const btn of document.querySelectorAll('[data-rsvp]')){
     if(btn.dataset.rsvp!==id)continue;
-    btn.disabled=!ev||ev.status==='cancelled'||isPastEvent(ev)||rsvpPending.has(id)||(btn.dataset.answer==='yes'&&ev.capacity>0&&count(id,'yes')>=ev.capacity&&answer(id)!=='yes');
+    btn.disabled=!rsvpDataReady||!ev||ev.status==='cancelled'||isPastEvent(ev)||rsvpPending.has(id)||(btn.dataset.answer==='yes'&&ev.capacity>0&&count(id,'yes')>=ev.capacity&&answer(id)!=='yes');
     btn.setAttribute('aria-busy',String(rsvpPending.has(id)));
   }
 }
 async function saveRsvp(id,status){
-  if(!isActive()||!['yes','maybe','no'].includes(status)||rsvpPending.has(id))return;
+  if(!isActive()||!rsvpDataReady||!['yes','maybe','no'].includes(status)||rsvpPending.has(id))return;
   const ev=events.find(e=>e.id===id);
   if(!ev||ev.status==='cancelled'||isPastEvent(ev))return;
   const current=answer(id);
@@ -1197,54 +1213,64 @@ async function saveRsvp(id,status){
 }
 // 過去・当日・未来を問わず完全削除。まず中止にして新規参加回答をサーバー側で止める。
 // RSVPを小分けに削除し、残件がゼロであることを確認して最後にイベントを削除する。
-let deletingEventId = null;
-async function permanentlyDeleteEvent(ev) {
-  if (!isActive() || !currentUser || deletingEventId) return;
-  if (!(ev.organizerId === currentUser.uid || isAdmin())) { alert('主催者または管理者のみ削除できます。'); return; }
-  const ok = confirm(`【完全削除の確認】\n${ev.title}\n（${dateJP(ev.date)}）\n\n開催日にかかわらず、イベントと全参加回答をデータベースから消去します。元に戻せません。\n未来のイベントを削除する場合は、参加予定者への連絡を別途行ってください。\n削除してよろしいですか？`);
-  if (!ok) return;
-  if (prompt('最終確認です。「削除」と入力すると実行します。', '') !== '削除') return;
-  const targetId = ev.id;
-  deletingEventId = targetId;
-  const buttons = [...document.querySelectorAll('[data-delete-event]')].filter(b => b.dataset.deleteEvent === targetId);
-  buttons.forEach(b => { b.disabled = true; b.setAttribute('aria-busy', 'true'); });
+function resetDeleteSession(){
+  deleteTarget=null;deleteSaving=null;
+  $('#deleteForm').reset();$('#deleteEventName').textContent='';$('#deleteError').textContent='';
+  for(const id of ['closeDelete','cancelDelete','confirmDelete','deleteConfirmText'])$('#'+id).disabled=false;
+  $('#confirmDelete').textContent='完全削除する';show('#deleteOverlay',false);
+}
+function closeDelete(){
+  if(deleteSaving)return;
+  resetDeleteSession();
+}
+function openDelete(ev){
+  if(!isActive()||deleteSaving||!ev||(ev.organizerId!==currentUser.uid&&!isAdmin()))return;
+  resetDeleteSession();
+  deleteTarget={id:ev.id,uid:currentUser.uid,generation:authGeneration};
+  $('#deleteEventName').textContent=ev.title+' ／ '+dateJP(ev.date);
+  show('#deleteOverlay',true);
+}
+async function permanentlyDeleteEvent(target){
+  if(!isActive()||!target||deleteSaving||target.uid!==currentUser.uid||target.generation!==authGeneration)return;
+  const token={id:target.id};deleteSaving=token;
+  const stillCurrent=()=>deleteSaving===token&&deleteTarget===target&&authGeneration===target.generation&&currentUser?.uid===target.uid&&isActive();
+  const verify=()=>{if(!stillCurrent())throw Error('認証状態が変わりました。');};
+  for(const id of ['closeDelete','cancelDelete','confirmDelete','deleteConfirmText'])$('#'+id).disabled=true;
+  $('#confirmDelete').textContent='削除中…';$('#deleteError').textContent='';
   try {
-    const eventRef = doc(db, 'events', targetId);
-    const fresh = await getDocFromServer(eventRef);
-    if (!fresh.exists()) throw new Error('このイベントはすでに削除されています。');
-    const latest = {...fresh.data(), id: fresh.id};
-    if (!(latest.organizerId === currentUser.uid || isAdmin())) throw new Error('削除権限がありません。');
-    // 中止状態への変更はFirestoreの既存イベント更新ルールに従う。
-    // v2.5ルールは中止イベントへの参加回答の作成・更新を拒否する。
-    if (latest.status !== 'cancelled') {
-      await updateDoc(eventRef, {status:'cancelled', updatedAt:serverTimestamp()});
-    }
-    const answersQuery = query(collection(db, 'rsvps'), where('eventId','==',targetId));
-    let removed = 0;
-    // ルール評価時の参照上限を避けるため、3件ずつ確実に削除する。
-    for (let pass = 0; pass < 5; pass++) {
-      const snapshot = await getDocsFromServer(answersQuery);
-      if (snapshot.empty) break;
-      for (let i=0; i<snapshot.docs.length; i+=3) {
-        const batch = writeBatch(db);
-        const group = snapshot.docs.slice(i, i+3);
-        for (const answerDoc of group) batch.delete(answerDoc.ref);
-        await batch.commit();
-        removed += group.length;
+    verify();
+    const eventRef=doc(db,'events',target.id);
+    const fresh=await getDocFromServer(eventRef);verify();
+    if(!fresh.exists())throw Error('このイベントはすでに削除されています。');
+    const latest=fresh.data();
+    if(latest.organizerId!==target.uid&&!isAdmin())throw Error('削除権限がありません。');
+    if(latest.status!=='cancelled'){await updateDoc(eventRef,{status:'cancelled',updatedAt:serverTimestamp()});verify();}
+    const answersQuery=query(collection(db,'rsvps'),where('eventId','==',target.id));
+    let removed=0;
+    for(let pass=0;pass<5;pass++){
+      const snapshot=await getDocsFromServer(answersQuery);verify();
+      if(snapshot.empty)break;
+      for(let i=0;i<snapshot.docs.length;i+=3){
+        verify();const batch=writeBatch(db),group=snapshot.docs.slice(i,i+3);
+        for(const answerDoc of group)batch.delete(answerDoc.ref);
+        await batch.commit();verify();removed+=group.length;
       }
     }
-    const remaining = await getDocsFromServer(answersQuery);
-    if (!remaining.empty) throw new Error('参加回答の削除が完了していません。もう一度「×」を押して再試行してください。');
-    // Firestore上の events/{id} 自体を削除する（非表示にするだけではない）。
+    const remaining=await getDocsFromServer(answersQuery);verify();
+    if(!remaining.empty)throw Error('参加回答の削除が完了していません。再試行してください。');
     await deleteDoc(eventRef);
-    toast(`イベントを完全削除しました（参加回答 ${removed} 件も削除）。`);
-  } catch (error) {
-    alert('削除が完了しませんでした。イベントは中止状態で残っている場合があります。\n' + errorText(error) + '\n\n再度「×」で削除を試せます。');
-  } finally {
-    deletingEventId = null;
-    buttons.forEach(b => { b.disabled = false; b.removeAttribute('aria-busy'); });
-  }
+    if(stillCurrent()){resetDeleteSession();toast('イベントを完全削除しました（参加回答 '+removed+' 件も削除）。');}
+  }catch(error){if(stillCurrent())$('#deleteError').textContent='削除が完了しませんでした。イベントは中止状態で残っている場合があります。\n'+errorText(error);}
+  finally{if(deleteSaving===token){deleteSaving=null;for(const id of ['closeDelete','cancelDelete','confirmDelete','deleteConfirmText'])$('#'+id).disabled=false;$('#confirmDelete').textContent='完全削除する';}}
 }
+$('#closeDelete').addEventListener('click',closeDelete);
+$('#cancelDelete').addEventListener('click',closeDelete);
+$('#deleteForm').addEventListener('submit',event=>{
+  event.preventDefault();
+  if($('#deleteConfirmText').value.trim()!=='削除'){$('#deleteError').textContent='「削除」と入力してください。';return;}
+  void permanentlyDeleteEvent(deleteTarget);
+});
+
 function readSharedEventId(href){
   try{
     const value=new URL(href).searchParams.get('event');
@@ -1380,7 +1406,7 @@ function renderAdmin() {
   }).join('') : '<p class="muted">操作履歴はありません。</p>';
 }
 function openManage(uid, action) {
-  if (!isAdmin()) return;
+  if (!isAdmin()||manageSaving) return;
   const target=members.find(m=>m.uid===uid);
   if (!target || target.role!=='member' || uid===currentUser.uid) return;
   const from=target.status;
@@ -1399,46 +1425,54 @@ function openManage(uid, action) {
   $('#confirmManage').textContent=actionText[action]+'を実行する';
   show('#manageOverlay',true);
 }
-function closeManage() { show('#manageOverlay',false); selectedManage=null; }
+function resetManageControls(){for(const id of ['confirmManage','closeManage','cancelManage','manageReason','removeConfirm'])$('#'+id).disabled=false;}
+function closeManage() { if(manageSaving)return;show('#manageOverlay',false); selectedManage=null; }
 $('#closeManage').addEventListener('click',closeManage);
 $('#cancelManage').addEventListener('click',closeManage);
-$('#manageForm').addEventListener('submit',async event => {
-  event.preventDefault(); $('#manageError').textContent='';
-  if (!isAdmin() || !selectedManage) return;
+$('#manageForm').addEventListener('submit',async event=>{
+  event.preventDefault();if(!isAdmin()||!selectedManage||manageSaving)return;
+  $('#manageError').textContent='';
+  const selection={...selectedManage},uid=currentUser.uid,generation=authGeneration,actorName=member.displayName;
   const reason=$('#manageReason').value.trim();
-  if (reason.length<5 || reason.length>500) {$('#manageError').textContent='理由は5〜500文字で入力してください。';return;}
-  if (selectedManage.action==='remove' && $('#removeConfirm').value.trim()!=='退会') {$('#manageError').textContent='「退会」と入力してください。';return;}
-  const current=members.find(m=>m.uid===selectedManage.uid);
-  if (!current || current.role !== 'member' || current.status !== selectedManage.from) {$('#manageError').textContent='会員の状態が変わっています。画面を確認してやり直してください。';return;}
-  if (!confirm(`${selectedManage.name} さんを「${actionText[selectedManage.action]}」にします。よろしいですか？`)) return;
-  const btn=$('#confirmManage'); btn.disabled=true;
-  try {
-    const logRef=doc(collection(db,'adminLogs'));
-    const batch=writeBatch(db);
-    batch.update(doc(db,'members',selectedManage.uid), {status:selectedManage.to,updatedAt:serverTimestamp(),lastActionId:logRef.id});
-    batch.set(logRef, {actorUid:currentUser.uid,actorName:member.displayName,targetUid:selectedManage.uid,targetName:current.displayName,
-      fromStatus:selectedManage.from,toStatus:selectedManage.to,action:selectedManage.action,reason,createdAt:serverTimestamp()});
+  if(reason.length<5||reason.length>500){$('#manageError').textContent='理由は5〜500文字で入力してください。';return;}
+  if(selection.action==='remove'&&$('#removeConfirm').value.trim()!=='退会'){$('#manageError').textContent='「退会」と入力してください。';return;}
+  const token={};manageSaving=token;
+  const valid=()=>manageSaving===token&&authGeneration===generation&&currentUser?.uid===uid&&isAdmin();
+  for(const id of ['confirmManage','closeManage','cancelManage','manageReason','removeConfirm'])$('#'+id).disabled=true;
+  try{
+    const ref=doc(db,'members',selection.uid),fresh=await getDocFromServer(ref);
+    if(!valid())return;
+    const current=fresh.exists()?fresh.data():null;
+    if(!current||current.role!=='member'||current.status!==selection.from||selection.uid===uid)throw Error('会員の状態が変わっています。画面を確認してやり直してください。');
+    if(!confirm(current.displayName+' さんを「'+actionText[selection.action]+'」にします。よろしいですか？'))return;
+    if(!valid())return;
+    const logRef=doc(collection(db,'adminLogs')),batch=writeBatch(db);
+    batch.update(ref,{status:selection.to,updatedAt:serverTimestamp(),lastActionId:logRef.id});
+    batch.set(logRef,{actorUid:uid,actorName,targetUid:selection.uid,targetName:current.displayName,fromStatus:selection.from,toStatus:selection.to,action:selection.action,reason,createdAt:serverTimestamp()});
     await batch.commit();
-    toast(`${current.displayName}さんの${actionText[selectedManage.action]}を記録しました。`);
-    closeManage();
-  } catch(err) {$('#manageError').textContent=errorText(err);}
-  finally {btn.disabled=false;}
+    if(valid()){toast(current.displayName+'さんの'+actionText[selection.action]+'を記録しました。');manageSaving=null;resetManageControls();closeManage();}
+  }catch(err){if(valid())$('#manageError').textContent=errorText(err);}
+  finally{if(manageSaving===token){manageSaving=null;resetManageControls();}}
 });
 function attachClick(event) {
   const btn=event.target.closest('button'); if (!btn) return;
   const d=btn.dataset;
   if (d.manage && d.uid) {openManage(d.uid,d.manage);return;}
   if (!isActive()) return;
-  if (d.deleteEvent) { const ev=events.find(e=>e.id===d.deleteEvent); if(ev) permanentlyDeleteEvent(ev); return; }
+  if (d.deleteEvent) { const ev=events.find(e=>e.id===d.deleteEvent); if(ev) openDelete(ev); return; }
   if (d.openMyEvent) {openMyEvent(d.openMyEvent);return;}
   if (d.rsvp) saveRsvp(d.rsvp,d.answer);
   if (d.edit) {const ev=events.find(e=>e.id===d.edit);if(ev)openEventDialog(ev);}
-  if (d.cancel) {const ev=events.find(e=>e.id===d.cancel);if(ev&&(ev.organizerId===currentUser.uid||isAdmin())&&confirm('このイベントを中止しますか？'))updateDoc(doc(db,'events',ev.id),{status:'cancelled',updatedAt:serverTimestamp()}).catch(err=>alert(errorText(err)));}
+  if (d.cancel) {const ev=events.find(e=>e.id===d.cancel);if(ev&&!isPastEvent(ev)&&ev.status!=='cancelled'&&(ev.organizerId===currentUser.uid||isAdmin())&&confirm('このイベントを中止しますか？'))updateDoc(doc(db,'events',ev.id),{status:'cancelled',updatedAt:serverTimestamp()}).catch(err=>alert(errorText(err)));}
   if (d.report) {openActivityReport(d.report);return;}
   if (d.share) {const ev=events.find(e=>e.id===d.share);if(ev)share(ev);}
   if (d.day && /^\d{4}-\d{2}-\d{2}$/.test(d.day) && d.day.slice(0,7)===calendarMonth) {calendarSelected=d.day;renderCalendar();return;}
 }
 document.addEventListener('click',attachClick);
+let renderedJstDay=todayInJapan();
+function refreshDateBoundary(){const today=todayInJapan();if(today!==renderedJstDay&&isActive()){renderedJstDay=today;render();}}
+document.addEventListener('visibilitychange',()=>{if(!document.hidden)refreshDateBoundary();});
+setInterval(refreshDateBoundary,60000);
 
 </script>
 <script>
