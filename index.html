@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#526b41"><title>ゆるつな香川｜会員専用アプリ v3.0-dev.5</title>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#526b41"><title>ゆるつな香川｜会員専用アプリ v3.0-dev.6</title>
 <style>
 :root{font-family:system-ui,-apple-system,'Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;background:#f2f7f5;color:#18352e;font-size:15px}*{box-sizing:border-box}body{margin:0}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}a{color:#176f66}.app{max-width:1000px;margin:auto;padding:0 16px 96px}.top{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:19px 0 16px}.brand{display:flex;align-items:center;gap:11px}.logo{width:45px;height:45px;border-radius:15px;display:grid;place-items:center;background:#168a7c;color:white;font-size:23px}h1{font-size:20px;margin:0}h2{font-size:18px;margin:0 0 12px}h3{font-size:16px;margin:0 0 8px}p{line-height:1.65}.muted{color:#617c72;font-size:13px}.badge{display:inline-block;border-radius:99px;padding:5px 9px;background:#e4f2ec;color:#176c61;font-size:12px;font-weight:700}.btn{border:0;border-radius:11px;background:#148777;color:white;font-weight:700;padding:11px 15px}.btn.light{background:#e5f1ed;color:#176f66}.btn.outline{border:1px solid #bdd9ce;background:white;color:#176f66}.btn.danger{background:#fce8e6;color:#ad3530}.btn.small{padding:7px 10px;font-size:13px}.panel{background:#fff;border:1px solid #dfebe6;border-radius:17px;padding:19px;margin:0 0 17px;box-shadow:0 3px 15px #15433508}.intro{background:linear-gradient(125deg,#126f6a,#43aa8c);color:white;border-radius:19px;padding:24px;margin-bottom:18px}.intro h2{font-size:24px}.intro p{margin:7px 0 0;color:#eafbf4}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.stack{display:grid;gap:13px}.grid{display:grid;gap:13px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.field{display:grid;gap:6px}label{font-size:13px;font-weight:700}.field input,.field textarea,.field select,.filter{border:1px solid #bbd2c8;border-radius:10px;padding:11px;width:100%;background:white;color:#173a31}.field textarea{min-height:85px;resize:vertical}small{color:#62776f}.notice{border:1px solid #dfd3ad;background:#fffae9;border-radius:10px;padding:11px;font-size:13px}.err{color:#b52e2e;font-size:13px;white-space:pre-wrap}.empty{padding:30px;text-align:center;color:#637a72;border:1px dashed #b9d4cb;border-radius:13px}.nav{display:flex;gap:7px;flex-wrap:wrap;padding-bottom:17px}.nav button{border:1px solid #d1e5db;border-radius:11px;background:white;color:#28665b;font-weight:700;padding:9px 14px}.nav button.active{background:#187e74;border-color:#187e74;color:white}.event{padding:17px}.event h3{margin:5px 0 9px}.details{color:#566e65;font-size:13px;line-height:1.7}.event p{white-space:pre-wrap;margin:9px 0}.counts{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}.counts span{background:#eff7f1;border-radius:9px;padding:6px 9px;font-size:12px}.answers{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 5px}.answers button{border:1px solid #c6ddd2;background:white;color:#1d5f53;border-radius:10px;padding:8px 12px}.answers button.selected{background:#147e72;color:white;border-color:#147e72}.names{font-size:12px;color:#648078}.calendarHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.week>div{text-align:center;font-size:12px;color:#71857e;padding:8px 0}.day{border:1px solid #e3ede8;background:white;min-height:66px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:5px;padding:7px 1px;cursor:pointer}.day.muted{opacity:.34}.dot{border-radius:99px;width:6px;height:6px;background:#139b82}.count{font-size:10px;color:#188378}.hide{display:none!important}.overlay{position:fixed;inset:0;background:#172a2485;display:grid;place-items:center;padding:15px;z-index:20}.dialog{background:white;border-radius:17px;width:min(560px,100%);max-height:92vh;overflow:auto;padding:18px}.dialog-header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}.dialog-header h2{margin:0}.footer{font-size:12px;text-align:center;color:#668076;padding:16px}.pill{border-radius:99px;padding:7px 11px;background:#e6f2ed;font-size:12px;color:#22695f}.loading{background:#fff;border-radius:10px;padding:14px;margin:0 0 16px}.delete-x{border:1px solid #e7b7b4;background:#fff6f5;color:#a52d2d;width:34px;height:34px;flex:0 0 34px;border-radius:50%;font-size:22px;font-weight:700;line-height:1;display:inline-flex;align-items:center;justify-content:center}.delete-x:focus-visible{outline:3px solid #a52d2d;outline-offset:2px}.delete-x:hover{background:#ffe5e2}.delete-x:disabled{opacity:.45}.past-label{font-size:12px;color:#63756d}@media(max-width:600px){.app{padding-inline:11px}.intro{padding:18px}.panel{padding:15px}.day{min-height:54px}.event{padding:14px}}
 .member-row{display:grid;gap:9px;padding:14px;border:1px solid #e1e9e5;border-radius:13px;background:#fcfffd}.member-row .name{font-size:16px;font-weight:700}.member-meta{font-size:12px;color:#5c746a}.flag{display:inline-block;padding:4px 8px;border-radius:8px;background:#e5f0ec;font-size:12px}.flag.suspended{color:#8d6000;background:#fff0d1}.flag.removed{color:#a33636;background:#ffe8e8}.flag.admin{color:#175d84;background:#e7f2fd}.audit-row{padding:10px;border-bottom:1px solid #e8efeb;font-size:13px;line-height:1.6}.audit-row:last-child{border-bottom:0}.audit-reason{white-space:pre-wrap;color:#5a6e66}.toast{position:fixed;right:16px;bottom:16px;background:#183c34;color:white;padding:12px 15px;border-radius:10px;z-index:40;max-width:400px;box-shadow:0 4px 18px #0003}.member-actions{display:flex;gap:6px;flex-wrap:wrap}.pendingHelp{background:#f2faf6;border:1px solid #b5d9c7;padding:12px;border-radius:12px}.subtleLink{border:0;background:none;color:#136e62;text-decoration:underline;padding:7px;cursor:pointer}.member-note{font-size:13px;white-space:pre-wrap;color:#526e64;line-height:1.6}.emailText{font-size:12px;color:#667c72;word-break:break-all}
@@ -200,7 +200,7 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
-/* v3.0-dev.5: a single-row menu. Only Events has a visible text label. */
+/* v3.0-dev.6: a single-row menu. Only Events has a visible text label. */
 .nav{display:flex;flex-wrap:nowrap;align-items:stretch;gap:7px}
 .nav button{position:relative;flex:0 0 54px;min-width:0;min-height:52px;height:52px;padding:0;flex-direction:row;white-space:nowrap;overflow-wrap:normal;font-size:16px;border-radius:11px}
 .nav button[data-tab="events"]{flex:1 1 0;font-size:17px;font-weight:800;padding-inline:10px}
@@ -213,6 +213,27 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
 #eventForm #submitEvent{width:100%;min-height:52px}
 #eventForm #discardEventDraft{width:100%;min-height:44px}
 #saveErr:empty{display:none}
+
+/* Event periods and personal activity; mobile-first, no new database fields. */
+.event-periods{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:6px;margin:0 0 12px}
+.event-periods button{background:#fff;color:var(--olive-dark);border:1px solid var(--border);border-radius:10px;min-height:44px;font-size:15px;font-weight:700;padding:6px 2px;white-space:nowrap}
+.event-periods button[aria-pressed="true"]{background:var(--olive);border-color:var(--olive);color:#fff}
+.profile-top p{margin:4px 0;overflow-wrap:anywhere}
+.profile-top #profileName{font-size:20px}
+.my-section-heading{display:flex;align-items:center;justify-content:space-between;gap:10px}
+.my-section-heading h3{margin:0;color:var(--olive-dark)}
+.my-count{font-size:19px;color:var(--olive-dark);font-weight:800;font-variant-numeric:tabular-nums}
+.my-event-panel .muted{margin:6px 0;font-size:14px}
+.my-event-row{display:flex;width:100%;justify-content:space-between;align-items:center;gap:10px;text-align:left;padding:12px 0;border:0;border-bottom:1px solid var(--border);background:none;color:var(--ink);min-height:54px}
+.my-event-row:last-child{border-bottom:0;padding-bottom:2px}
+.my-event-text{display:grid;gap:3px;min-width:0;overflow-wrap:anywhere}
+.my-event-text strong{font-size:17px;line-height:1.45}
+.my-event-date{font-size:14px;color:var(--olive-dark)}
+.my-event-arrow{font-size:28px;color:var(--olive);flex:none}
+.my-event-row .muted{margin:0}
+.my-empty{padding-top:6px}
+[data-event-card]{scroll-margin-top:12px}
+@media(max-width:360px){.event-periods{gap:4px}.event-periods button{font-size:13px}}
 </style><link rel="manifest" href="./manifest.json">
 <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png?v=olive2">
 <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=olive2">
@@ -222,7 +243,7 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
 <meta name="mobile-web-app-capable" content="yes">
 </head><body>
 <div class="app">
-<header class="top"><div class="brand"><div class="logo"><img src="./icon-192.png?v=olive2" alt="オリーブの輪・ゆるつな香川のロゴ" width="45" height="45"></div><div><h1>ゆるつな香川</h1><div class="muted">香川県ゆるつな倶楽部・会員専用アプリ v3.0-dev.5</div></div></div><div id="account" class="row"></div></header>
+<header class="top"><div class="brand"><div class="logo"><img src="./icon-192.png?v=olive2" alt="オリーブの輪・ゆるつな香川のロゴ" width="45" height="45"></div><div><h1>ゆるつな香川</h1><div class="muted">香川県ゆるつな倶楽部・会員専用アプリ v3.0-dev.6</div></div></div><div id="account" class="row"></div></header>
 
 <div id="updateBanner" class="update-banner hide" role="status"><span>新しいバージョンがあります。入力内容を保存してから更新してください。</span><button type="button" class="btn small" id="applyPwaUpdate">更新する</button></div>
 <!-- v2.9: LINEから外部ブラウザーへ移動し、スマホに追加する案内。ホーム画面アイコンからの起動時には隠す -->
@@ -297,9 +318,16 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
 <div id="main" class="hide"><div class="intro"><span class="badge">会員なら誰でも企画OK</span><h2>イベントを企画しよう！</h2></div>
 <nav class="nav" aria-label="メインメニュー"><button type="button" data-tab="events" class="active" aria-pressed="true">イベント</button><button type="button" data-tab="calendar" aria-label="カレンダー" title="カレンダー" aria-pressed="false"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="3" y="5" width="18" height="16" rx="2"/><path d="M16 3v4M8 3v4M3 10h18M8 14h2m4 0h2m-8 3h2m4 0h2"/></svg></button><button type="button" data-tab="profile" aria-label="マイページ" title="マイページ" aria-pressed="false"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="8" r="3.5"/><path d="M4.5 21v-2a7.5 7.5 0 0 1 15 0v2"/></svg></button><button type="button" data-tab="admin" id="adminTab" class="hide" aria-label="会員管理" title="会員管理" aria-pressed="false"><svg class="nav-icon" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 3 3.8 6.5v5c0 4.2 3.4 7.5 8.2 9.5 4.8-2 8.2-5.3 8.2-9.5v-5L12 3Z"/><path d="m9 12 2 2 4-4"/></svg><span id="adminPendingCount" class="nav-count hide" aria-hidden="true"></span></button></nav>
 <section id="eventsPage"><div class="row event-heading"><div><h2>イベント一覧</h2><div id="eventTotal" class="muted"></div></div><button id="newEvent" class="btn">＋ イベントを企画する</button></div>
-<div class="panel event-filter"><div><label for="areaFilter">地域を選ぶ</label><select class="filter" id="areaFilter"><option value="">すべての地域</option><option>高松</option><option>東讃</option><option>中讃</option><option>西讃</option><option>島しょ部</option><option>その他</option></select></div><div><label for="keyword">キーワード</label><input class="filter" id="keyword" placeholder="例：カラオケ、島めぐり"></div></div><div id="eventsList" class="stack"></div></section>
+<div id="eventPeriods" class="event-periods" role="group" aria-label="イベントの表示期間"><button type="button" data-period="upcoming" aria-pressed="true">開催予定</button><button type="button" data-period="past" aria-pressed="false">過去</button><button type="button" data-period="cancelled" aria-pressed="false">中止</button><button type="button" data-period="all" aria-pressed="false">すべて</button></div><div class="panel event-filter"><div><label for="areaFilter">地域を選ぶ</label><select class="filter" id="areaFilter"><option value="">すべての地域</option><option>高松</option><option>東讃</option><option>中讃</option><option>西讃</option><option>島しょ部</option><option>その他</option></select></div><div><label for="keyword">キーワード</label><input class="filter" id="keyword" placeholder="例：カラオケ、島めぐり"></div></div><div id="eventsList" class="stack"></div></section>
 <section id="calendarPage" class="hide"><div class="panel"><div class="calendarHead"><button class="btn outline small" id="prevMonth">‹ 前月</button><h2 id="monthName"></h2><button class="btn outline small" id="nextMonth">次月 ›</button></div><div class="week" id="calDays"></div><div id="dayEvents" style="margin-top:14px"></div></div></section>
-<section id="profilePage" class="hide"><div class="panel"><h2>マイページ</h2><p><strong id="profileName"></strong></p><p class="muted" id="profileEmail"></p>
+<section id="profilePage" class="hide"><div class="panel profile-top"><h2>マイページ</h2><p><strong id="profileName"></strong></p><p class="muted" id="profileEmail"></p></div>
+<div id="myEventSummary" class="my-event-summary">
+  <section class="panel my-event-panel"><div class="my-section-heading"><h3>参加予定</h3><span id="myUpcomingCount" class="my-count">0</span></div><div id="myUpcomingList"></div></section>
+  <section class="panel my-event-panel"><div class="my-section-heading"><h3>検討中</h3><span id="myMaybeCount" class="my-count">0</span></div><div id="myMaybeList"></div></section>
+  <section class="panel my-event-panel"><div class="my-section-heading"><h3>自分の企画</h3><span id="myHostedCount" class="my-count">0</span></div><div id="myHostedList"></div></section>
+  <section class="panel my-event-panel"><div class="my-section-heading"><h3>過去の参加回答</h3><span id="myHistoryCount" class="my-count">0</span></div><p class="muted">参加・検討中・不参加の回答履歴です。実際の出席を証明するものではありません。</p><div id="myHistoryList"></div></section>
+</div>
+<div class="panel"><h3>アカウント設定</h3>
 <form id="profileRenameForm" class="profile-name-edit">
   <h3>✏️ 表示名を変更する</h3>
   <p class="muted">LINEグループで使っている名前と合わせてください。LINEの名前を変えても、アプリには自動反映されません。</p>
@@ -326,7 +354,7 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
   <div class="panel"><div class="row"><h2>管理操作の履歴</h2><span class="muted">直近50件</span></div><div id="auditList" class="stack"></div></div>
 </section>
 </div>
-<footer class="footer">ゆるつな香川｜会員専用イベント管理アプリ v3.0-dev.5</footer>
+<footer class="footer">ゆるつな香川｜会員専用イベント管理アプリ v3.0-dev.6</footer>
 </div>
 <div id="eventOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"><div class="dialog"><div class="dialog-header"><h2 id="dialogTitle">イベントを企画する</h2><button class="btn light small" id="closeEvent">閉じる ✕</button></div><form id="eventForm" class="stack"><p id="eventDraftStatus" class="muted hide" role="status" aria-live="polite"></p><input id="eventId" type="hidden"><div class="field"><label for="title">イベント名 *</label><input id="title" required maxlength="90" placeholder="例：高松カラオケ会"></div><div class="grid"><div class="field"><label for="eventDate">開催日 *</label><input id="eventDate" type="date" required></div><div class="field"><label for="eventTime">開始時刻 *</label><input id="eventTime" type="time" required value="14:00"></div></div><div class="grid"><div class="field"><label for="area">地域 *</label><select id="area" required><option>高松</option><option>東讃</option><option>中讃</option><option>西讃</option><option>島しょ部</option><option>その他</option></select></div><div class="field"><label for="place">会場・集合場所 *</label><input id="place" required maxlength="120"></div></div><div class="grid"><div class="field"><label for="minimum">最低催行人数（人）</label><input id="minimum" type="number" min="1" max="100" value="3" required></div><div class="field"><label for="capacity">定員（0＝制限なし）</label><input id="capacity" type="number" min="0" max="200" value="0" required></div></div><div class="field"><label for="details">内容・参加費・注意事項</label><textarea id="details" maxlength="1200" placeholder="途中参加可、参加費は各自負担など"></textarea></div><p class="err" id="saveErr" role="alert"></p><button class="btn" id="submitEvent" type="submit">イベントを保存する</button><button class="btn outline hide" id="discardEventDraft" type="button">入力を取り消す</button></form></div></div>
 <div id="manageOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="manageTitle">
@@ -373,6 +401,9 @@ let identityUnsub = null, dataUnsubs = [], adminUnsubs = [];
 let dataStarted = false, adminStarted = false, memberReady = false;
 let activeTab = 'events', month = new Date(), selectedManage = null;
 let authGeneration = 0;
+let eventPeriod='upcoming';
+const rsvpPending=new Map();
+let eventDataReady=false,rsvpDataReady=false;
 let eventDrafts = new Map(), eventEditor = null, eventSaving = null;
 let identityTimer = null;
 function stopIdentityTimer() { if (identityTimer !== null) clearTimeout(identityTimer); identityTimer = null; }
@@ -399,6 +430,9 @@ function clearData() {
   dataUnsubs.forEach(fn => fn()); dataUnsubs = []; dataStarted = false;
   adminUnsubs.forEach(fn => fn()); adminUnsubs = []; adminStarted = false;
   events = []; rsvps = []; members = []; adminLogs = [];
+  rsvpPending.clear(); eventPeriod='upcoming'; eventDataReady=false; rsvpDataReady=false;
+  for(const id of ['myUpcomingList','myMaybeList','myHostedList','myHistoryList']) $('#'+id).textContent='';
+  for(const id of ['myUpcomingCount','myMaybeCount','myHostedCount','myHistoryCount']) $('#'+id).textContent='—';
   selectedManage = null;
   resetEventEditorSession();
   for (const id of ['eventsList','dayEvents','calDays','memberList','auditList','profileName','profileEmail','eventTotal','memberTotal']) $('#'+id).textContent = '';
@@ -433,11 +467,11 @@ function subscribeActiveData() {
   const generation = authGeneration;
   dataUnsubs.push(onSnapshot(collection(db, 'events'), snap => {
     if (generation !== authGeneration || !isActive()) return;
-    events = snap.docs.map(d => ({...d.data(), id:d.id})); render();
+    events = snap.docs.map(d => ({...d.data(), id:d.id})); eventDataReady=true; render();
   }, err => message(errorText(err))));
   dataUnsubs.push(onSnapshot(collection(db, 'rsvps'), snap => {
     if (generation !== authGeneration || !isActive()) return;
-    rsvps = snap.docs.map(d => ({...d.data(), id:d.id})); render();
+    rsvps = snap.docs.map(d => ({...d.data(), id:d.id})); rsvpDataReady=true; render();
   }, err => message(errorText(err))));
 }
 function subscribeAdminData() {
@@ -800,6 +834,11 @@ document.querySelectorAll('[data-tab]').forEach(btn => btn.addEventListener('cli
   if (btn.dataset.tab === 'admin' && !isAdmin()) return;
   activeTab = btn.dataset.tab; render();
 }));
+$('#eventPeriods').addEventListener('click', event => {
+  const period=event.target.closest('button[data-period]')?.dataset.period;
+  if(!isActive()||!['upcoming','past','cancelled','all'].includes(period))return;
+  eventPeriod=period; render();
+});
 $('#areaFilter').addEventListener('change', render);
 $('#keyword').addEventListener('input', render);
 $('#memberFilter').addEventListener('change', renderAdmin);
@@ -817,35 +856,88 @@ function isPastEvent(ev) { return typeof ev?.date === 'string' && /^\d{4}-\d{2}-
 function displayEvent(ev) {
   const yes=count(ev.id,'yes'), maybe=count(ev.id,'maybe'), no=count(ev.id,'no');
   const my=answer(ev.id), isOwner=ev.organizerId === currentUser.uid || isAdmin();
-  const allowed=ev.status !== 'cancelled';
+  const allowed=ev.status !== 'cancelled' && !isPastEvent(ev);
+  const saving=rsvpPending.has(ev.id);
   const names=rsvps.filter(r => r.eventId === ev.id && r.status === 'yes').map(r => esc(r.name || '参加希望')).join('、');
   const full = ev.capacity > 0 && yes >= ev.capacity;
-  return `<article class="panel event">
+  return `<article class="panel event" data-event-card="${esc(ev.id)}">
     <div class="row"><div class="row"><span class="badge">${ev.status === 'cancelled' ? '中止' : yes >= ev.minimum ? '最低人数に到達' : '参加者募集中'} ／ ${esc(ev.area)}</span>${isPastEvent(ev) ? '<span class="past-label">過去のイベント</span>' : ''}<span class="muted">主催：${esc(ev.organizerName)}</span></div>${isOwner ? `<button type="button" class="delete-x" data-delete-event="${esc(ev.id)}" title="このイベントを完全削除（開催日に関係なく）" aria-label="${esc(ev.title)}を完全削除">×</button>` : ''}</div>
-    <h3>${esc(ev.title)}</h3><div class="details">📅 ${dateJP(ev.date)} ${esc(ev.time)}　📍 ${esc(ev.place)}</div>
+    <h3>${esc(ev.title)}</h3><div class="details">📅 ${esc(dateJP(ev.date))} ${esc(ev.time)}　📍 ${esc(ev.place)}</div>
     ${ev.details ? `<p>${esc(ev.details)}</p>` : ''}
-    <div class="counts"><span>🙋 参加 ${yes}名</span><span>🤔 検討中 ${maybe}名</span><span>— 不参加 ${no}名</span><span>最低催行 ${ev.minimum}名</span>${ev.capacity ? `<span>定員 ${ev.capacity}名</span>` : ''}</div>
+    <div class="counts"><span>🙋 参加 ${yes}名</span><span>🤔 検討中 ${maybe}名</span><span>— 不参加 ${no}名</span><span>最低催行 ${esc(ev.minimum)}名</span>${ev.capacity ? `<span>定員 ${esc(ev.capacity)}名</span>` : ''}</div>
     ${names ? `<p class="names">参加予定：${names}</p>` : ''}
     ${allowed ? `<div class="answers">
-      <button data-rsvp="${esc(ev.id)}" data-answer="yes" class="${my === 'yes' ? 'selected' : ''}" ${full && my !== 'yes' ? 'disabled' : ''}>参加する</button>
-      <button data-rsvp="${esc(ev.id)}" data-answer="maybe" class="${my === 'maybe' ? 'selected' : ''}">検討中</button>
-      <button data-rsvp="${esc(ev.id)}" data-answer="no" class="${my === 'no' ? 'selected' : ''}">不参加</button></div>` : ''}
+      <button type="button" data-rsvp="${esc(ev.id)}" data-answer="yes" class="${my === 'yes' ? 'selected' : ''}" ${saving || (full && my !== 'yes') ? 'disabled' : ''} aria-pressed="${my === 'yes'}">参加する</button>
+      <button data-rsvp="${esc(ev.id)}" data-answer="maybe" class="${my === 'maybe' ? 'selected' : ''}" ${saving ? 'disabled' : ''} aria-pressed="${my === 'maybe'}">検討中</button>
+      <button data-rsvp="${esc(ev.id)}" data-answer="no" class="${my === 'no' ? 'selected' : ''}" ${saving ? 'disabled' : ''} aria-pressed="${my === 'no'}">不参加</button></div>` : ''}
     <div class="row" style="margin-top:12px">
       ${isOwner ? `<div class="row"><button class="btn outline small" data-edit="${esc(ev.id)}">企画を編集</button>${ev.status !== 'cancelled' ? `<button class="btn danger small" data-cancel="${esc(ev.id)}">開催を中止する</button>` : ''}</div>` : '<span></span>'}
       <button class="btn light small" data-share="${esc(ev.id)}">LINEで案内</button>
     </div></article>`;
+}
+function eventCategory(ev,today=todayInJapan()){
+  if(ev.status==='cancelled')return 'cancelled';
+  return typeof ev.date==='string'&&ev.date<today?'past':'upcoming';
+}
+function compareEventTime(a,b){
+  return String(a.date||'9999-12-31').localeCompare(String(b.date||'9999-12-31'))||String(a.time||'').localeCompare(String(b.time||''))||String(a.id||'').localeCompare(String(b.id||''));
+}
+function sortEvents(list,period,today=todayInJapan()){
+  return [...list].sort((a,b)=>{
+    if(period==='past'||period==='cancelled')return compareEventTime(b,a);
+    if(period==='all'){
+      const order={upcoming:0,past:1,cancelled:2},ac=eventCategory(a,today),bc=eventCategory(b,today);
+      if(ac!==bc)return order[ac]-order[bc];
+      if(ac!=='upcoming')return compareEventTime(b,a);
+    }
+    return compareEventTime(a,b);
+  });
+}
+function buildMyGroups(allEvents,allRsvps,uid,today){
+  const replies=new Map(allRsvps.filter(r=>r.uid===uid).map(r=>[r.eventId,r.status]));
+  const future=allEvents.filter(ev=>eventCategory(ev,today)==='upcoming');
+  return {
+    upcoming:sortEvents(future.filter(ev=>replies.get(ev.id)==='yes'),'upcoming',today),
+    maybe:sortEvents(future.filter(ev=>replies.get(ev.id)==='maybe'),'upcoming',today),
+    hosted:sortEvents(allEvents.filter(ev=>ev.organizerId===uid),'all',today),
+    history:sortEvents(allEvents.filter(ev=>eventCategory(ev,today)!=='upcoming'&&['yes','maybe','no'].includes(replies.get(ev.id))),'past',today)
+  };
+}
+function renderMyEvents(){
+  if(!isActive())return;
+  const groups=buildMyGroups(events,rsvps,currentUser.uid,todayInJapan());
+  const states={yes:'参加',maybe:'検討中',no:'不参加'};
+  for(const [key,label] of [['upcoming','Upcoming'],['maybe','Maybe'],['hosted','Hosted'],['history','History']]){
+    const list=groups[key],ready=eventDataReady&&(key==='hosted'||rsvpDataReady);
+    $('#my'+label+'Count').textContent=ready?String(list.length):'—';
+    $('#my'+label+'List').innerHTML=!ready?'<p class="muted my-empty">確認中…</p>':!list.length?'<p class="muted my-empty">該当するイベントはありません。</p>':list.map(ev=>{
+      const category=eventCategory(ev),reply=states[answer(ev.id)],status=category==='cancelled'?'中止':category==='past'?'過去の企画':'開催予定';
+      return '<button type="button" class="my-event-row" data-open-my-event="'+esc(ev.id)+'"><span class="my-event-text"><span class="my-event-date">'+esc(dateJP(ev.date))+' '+esc(ev.time)+'</span><strong>'+esc(ev.title)+'</strong><span class="muted">'+esc(ev.place)+' ／ '+status+(reply?' ／ 回答：'+reply:'')+'</span></span><span class="my-event-arrow" aria-hidden="true">›</span></button>';
+    }).join('');
+  }
+}
+function openMyEvent(id){
+  const ev=events.find(e=>e.id===id);
+  if(!ev||!isActive())return;
+  eventPeriod=eventCategory(ev);
+  $('#areaFilter').value='';$('#keyword').value='';
+  activeTab='events';render();
+  const card=[...document.querySelectorAll('#eventsList [data-event-card]')].find(el=>el.dataset.eventCard===id);
+  if(card){card.scrollIntoView({block:'start',behavior:'auto'});card.setAttribute('tabindex','-1');card.focus({preventScroll:true});}
 }
 function render() {
   if (!isActive()) return;
   document.querySelectorAll('[data-tab]').forEach(btn => {const selected=btn.dataset.tab === activeTab;btn.classList.toggle('active',selected);btn.setAttribute('aria-pressed',String(selected));});
   show('#eventsPage',activeTab === 'events'); show('#calendarPage',activeTab === 'calendar');
   show('#profilePage',activeTab === 'profile'); show('#adminPage',activeTab === 'admin' && isAdmin());
-  const area=$('#areaFilter').value, term=$('#keyword').value.toLowerCase().trim();
-  const list=events.filter(ev => (!area || ev.area === area) && (!term || [ev.title,ev.place,ev.details].join(' ').toLowerCase().includes(term))).sort((a,b) => a.date.localeCompare(b.date));
-  $('#eventTotal').textContent=`全 ${list.length} 件の企画（取消済み含む）`;
-  $('#eventsList').innerHTML=list.length ? list.map(displayEvent).join('') : '<div class="empty">イベントがまだありません。最初の企画を投稿してみましょう！</div>';
+  document.querySelectorAll('[data-period]').forEach(btn=>btn.setAttribute('aria-pressed',String(btn.dataset.period===eventPeriod)));
+  const area=$('#areaFilter').value,term=$('#keyword').value.toLowerCase().trim(),today=todayInJapan();
+  const list=sortEvents(events.filter(ev=>(eventPeriod==='all'||eventCategory(ev,today)===eventPeriod)&&(!area||ev.area===area)&&(!term||[ev.title,ev.place,ev.details].join(' ').toLowerCase().includes(term))),eventPeriod,today);
+  $('#eventTotal').textContent=eventDataReady?list.length+'件の企画':'イベントを確認中…';
+  $('#eventsList').innerHTML=list.length?list.map(displayEvent).join(''):!eventDataReady?'<div class="empty">イベントを確認中…</div>':eventPeriod==='upcoming'?'<div class="empty">開催予定のイベントはありません。</div>':'<div class="empty">該当するイベントはありません。</div>';
   renderCalendar();
-  if (activeTab === 'admin') renderAdmin();
+  if(activeTab==='profile')renderMyEvents();
+  if(activeTab==='admin')renderAdmin();
 }
 function renderCalendar() {
   if (!isActive()) return;
@@ -951,16 +1043,29 @@ $('#eventForm').addEventListener('submit', async event => {
   } catch(err) {if(current())$('#saveErr').textContent=errorText(err);}
   finally {if(eventSaving===token){eventSaving=null;btn.disabled=false;btn.textContent=normalLabel;$('#closeEvent').disabled=false;$('#discardEventDraft').disabled=false;for(const field of eventFields)$('#'+field).disabled=false;}}
 });
-async function saveRsvp(id, status) {
-  if (!isActive()) return;
+function refreshRsvpButtons(id){
   const ev=events.find(e=>e.id===id);
-  if (!ev || ev.status === 'cancelled') return;
+  for(const btn of document.querySelectorAll('[data-rsvp]')){
+    if(btn.dataset.rsvp!==id)continue;
+    btn.disabled=!ev||ev.status==='cancelled'||isPastEvent(ev)||rsvpPending.has(id)||(btn.dataset.answer==='yes'&&ev.capacity>0&&count(id,'yes')>=ev.capacity&&answer(id)!=='yes');
+    btn.setAttribute('aria-busy',String(rsvpPending.has(id)));
+  }
+}
+async function saveRsvp(id,status){
+  if(!isActive()||!['yes','maybe','no'].includes(status)||rsvpPending.has(id))return;
+  const ev=events.find(e=>e.id===id);
+  if(!ev||ev.status==='cancelled'||isPastEvent(ev))return;
   const current=answer(id);
-  if (status === 'yes' && ev.capacity && count(id,'yes')>=ev.capacity && current!=='yes') {alert('現在、定員に達しています。');return;}
-  try {
-    await setDoc(doc(db,'rsvps',`${id}_${currentUser.uid}`),{uid:currentUser.uid,eventId:id,name:member.displayName||'会員',status,updatedAt:serverTimestamp()},{merge:true});
-    toast('参加回答を保存しました。');
-  } catch(err) {alert(errorText(err));}
+  if(status===current)return;
+  if(status==='yes'&&ev.capacity>0&&count(id,'yes')>=ev.capacity){toast('現在、定員に達しています。');return;}
+  const uid=currentUser.uid,generation=authGeneration,token={};
+  rsvpPending.set(id,token);refreshRsvpButtons(id);
+  const stillCurrent=()=>rsvpPending.get(id)===token&&authGeneration===generation&&currentUser?.uid===uid&&isActive();
+  try{
+    await setDoc(doc(db,'rsvps',id+'_'+uid),{uid,eventId:id,name:member.displayName||'会員',status,updatedAt:serverTimestamp()},{merge:true});
+    if(stillCurrent())toast('参加回答を保存しました。');
+  }catch(err){if(stillCurrent())toast('参加回答を保存できませんでした。'+errorText(err));}
+  finally{if(rsvpPending.get(id)===token){rsvpPending.delete(id);if(isActive()&&authGeneration===generation&&currentUser?.uid===uid)refreshRsvpButtons(id);}}
 }
 // 過去・当日・未来を問わず完全削除。まず中止にして新規参加回答をサーバー側で止める。
 // RSVPを小分けに削除し、残件がゼロであることを確認して最後にイベントを削除する。
@@ -1096,6 +1201,7 @@ function attachClick(event) {
   if (d.manage && d.uid) {openManage(d.uid,d.manage);return;}
   if (!isActive()) return;
   if (d.deleteEvent) { const ev=events.find(e=>e.id===d.deleteEvent); if(ev) permanentlyDeleteEvent(ev); return; }
+  if (d.openMyEvent) {openMyEvent(d.openMyEvent);return;}
   if (d.rsvp) saveRsvp(d.rsvp,d.answer);
   if (d.edit) {const ev=events.find(e=>e.id===d.edit);if(ev)openEventDialog(ev);}
   if (d.cancel) {const ev=events.find(e=>e.id===d.cancel);if(ev&&(ev.organizerId===currentUser.uid||isAdmin())&&confirm('このイベントを中止しますか？'))updateDoc(doc(db,'events',ev.id),{status:'cancelled',updatedAt:serverTimestamp()}).catch(err=>alert(errorText(err)));}
