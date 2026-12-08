@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#526b41"><title>ゆるつな香川｜会員専用アプリ v3.0-dev.9</title>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#526b41"><title>ゆるつな香川｜会員専用アプリ v3.0-dev.10</title>
 <style>
 :root{font-family:system-ui,-apple-system,'Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;background:#f2f7f5;color:#18352e;font-size:15px}*{box-sizing:border-box}body{margin:0}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}a{color:#176f66}.app{max-width:1000px;margin:auto;padding:0 16px 96px}.top{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:19px 0 16px}.brand{display:flex;align-items:center;gap:11px}.logo{width:45px;height:45px;border-radius:15px;display:grid;place-items:center;background:#168a7c;color:white;font-size:23px}h1{font-size:20px;margin:0}h2{font-size:18px;margin:0 0 12px}h3{font-size:16px;margin:0 0 8px}p{line-height:1.65}.muted{color:#617c72;font-size:13px}.badge{display:inline-block;border-radius:99px;padding:5px 9px;background:#e4f2ec;color:#176c61;font-size:12px;font-weight:700}.btn{border:0;border-radius:11px;background:#148777;color:white;font-weight:700;padding:11px 15px}.btn.light{background:#e5f1ed;color:#176f66}.btn.outline{border:1px solid #bdd9ce;background:white;color:#176f66}.btn.danger{background:#fce8e6;color:#ad3530}.btn.small{padding:7px 10px;font-size:13px}.panel{background:#fff;border:1px solid #dfebe6;border-radius:17px;padding:19px;margin:0 0 17px;box-shadow:0 3px 15px #15433508}.intro{background:linear-gradient(125deg,#126f6a,#43aa8c);color:white;border-radius:19px;padding:24px;margin-bottom:18px}.intro h2{font-size:24px}.intro p{margin:7px 0 0;color:#eafbf4}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.stack{display:grid;gap:13px}.grid{display:grid;gap:13px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.field{display:grid;gap:6px}label{font-size:13px;font-weight:700}.field input,.field textarea,.field select,.filter{border:1px solid #bbd2c8;border-radius:10px;padding:11px;width:100%;background:white;color:#173a31}.field textarea{min-height:85px;resize:vertical}small{color:#62776f}.notice{border:1px solid #dfd3ad;background:#fffae9;border-radius:10px;padding:11px;font-size:13px}.err{color:#b52e2e;font-size:13px;white-space:pre-wrap}.empty{padding:30px;text-align:center;color:#637a72;border:1px dashed #b9d4cb;border-radius:13px}.nav{display:flex;gap:7px;flex-wrap:wrap;padding-bottom:17px}.nav button{border:1px solid #d1e5db;border-radius:11px;background:white;color:#28665b;font-weight:700;padding:9px 14px}.nav button.active{background:#187e74;border-color:#187e74;color:white}.event{padding:17px}.event h3{margin:5px 0 9px}.details{color:#566e65;font-size:13px;line-height:1.7}.event p{white-space:pre-wrap;margin:9px 0}.counts{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}.counts span{background:#eff7f1;border-radius:9px;padding:6px 9px;font-size:12px}.answers{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 5px}.answers button{border:1px solid #c6ddd2;background:white;color:#1d5f53;border-radius:10px;padding:8px 12px}.answers button.selected{background:#147e72;color:white;border-color:#147e72}.names{font-size:12px;color:#648078}.calendarHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.week>div{text-align:center;font-size:12px;color:#71857e;padding:8px 0}.day{border:1px solid #e3ede8;background:white;min-height:66px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:5px;padding:7px 1px;cursor:pointer}.day.muted{opacity:.34}.dot{border-radius:99px;width:6px;height:6px;background:#139b82}.count{font-size:10px;color:#188378}.hide{display:none!important}.overlay{position:fixed;inset:0;background:#172a2485;display:grid;place-items:center;padding:15px;z-index:20}.dialog{background:white;border-radius:17px;width:min(560px,100%);max-height:92vh;overflow:auto;padding:18px}.dialog-header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}.dialog-header h2{margin:0}.footer{font-size:12px;text-align:center;color:#668076;padding:16px}.pill{border-radius:99px;padding:7px 11px;background:#e6f2ed;font-size:12px;color:#22695f}.loading{background:#fff;border-radius:10px;padding:14px;margin:0 0 16px}.delete-x{border:1px solid #e7b7b4;background:#fff6f5;color:#a52d2d;width:34px;height:34px;flex:0 0 34px;border-radius:50%;font-size:22px;font-weight:700;line-height:1;display:inline-flex;align-items:center;justify-content:center}.delete-x:focus-visible{outline:3px solid #a52d2d;outline-offset:2px}.delete-x:hover{background:#ffe5e2}.delete-x:disabled{opacity:.45}.past-label{font-size:12px;color:#63756d}@media(max-width:600px){.app{padding-inline:11px}.intro{padding:18px}.panel{padding:15px}.day{min-height:54px}.event{padding:14px}}
 .member-row{display:grid;gap:9px;padding:14px;border:1px solid #e1e9e5;border-radius:13px;background:#fcfffd}.member-row .name{font-size:16px;font-weight:700}.member-meta{font-size:12px;color:#5c746a}.flag{display:inline-block;padding:4px 8px;border-radius:8px;background:#e5f0ec;font-size:12px}.flag.suspended{color:#8d6000;background:#fff0d1}.flag.removed{color:#a33636;background:#ffe8e8}.flag.admin{color:#175d84;background:#e7f2fd}.audit-row{padding:10px;border-bottom:1px solid #e8efeb;font-size:13px;line-height:1.6}.audit-row:last-child{border-bottom:0}.audit-reason{white-space:pre-wrap;color:#5a6e66}.toast{position:fixed;right:16px;bottom:16px;background:#183c34;color:white;padding:12px 15px;border-radius:10px;z-index:40;max-width:400px;box-shadow:0 4px 18px #0003}.member-actions{display:flex;gap:6px;flex-wrap:wrap}.pendingHelp{background:#f2faf6;border:1px solid #b5d9c7;padding:12px;border-radius:12px}.subtleLink{border:0;background:none;color:#136e62;text-decoration:underline;padding:7px;cursor:pointer}.member-note{font-size:13px;white-space:pre-wrap;color:#526e64;line-height:1.6}.emailText{font-size:12px;color:#667c72;word-break:break-all}
@@ -200,7 +200,7 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
-/* v3.0-dev.9: a single-row menu. Only Events has a visible text label. */
+/* v3.0-dev.10: a single-row menu. Only Events has a visible text label. */
 .nav{display:flex;flex-wrap:nowrap;align-items:stretch;gap:7px}
 .nav button{position:relative;flex:0 0 54px;min-width:0;min-height:52px;height:52px;padding:0;flex-direction:row;white-space:nowrap;overflow-wrap:normal;font-size:16px;border-radius:11px}
 .nav button[data-tab="events"]{flex:1 1 0;font-size:17px;font-weight:800;padding-inline:10px}
@@ -296,6 +296,12 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
 .share-actions{display:grid;gap:8px}
 .share-actions a{text-align:center;text-decoration:none;display:block}
 #shareResult{margin:10px 0 0}
+
+/* Activity report composer: no persistent storage, no automatic posting. */
+.report-event-name{font-size:17px;font-weight:750;color:var(--olive-dark);padding:12px;margin:0 0 15px;background:var(--soft);border-radius:10px;overflow-wrap:anywhere}
+#reportForm textarea{min-height:155px;line-height:1.65}
+#reportForm .muted{margin:0;font-size:14px}
+#reportError:empty{display:none}
 </style><link rel="manifest" href="./manifest.json">
 <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png?v=olive2">
 <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=olive2">
@@ -305,7 +311,7 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
 <meta name="mobile-web-app-capable" content="yes">
 </head><body>
 <div class="app">
-<header class="top"><div class="brand"><div class="logo"><img src="./icon-192.png?v=olive2" alt="オリーブの輪・ゆるつな香川のロゴ" width="45" height="45"></div><div><h1>ゆるつな香川</h1><div class="muted">香川県ゆるつな倶楽部・会員専用アプリ v3.0-dev.9</div></div></div><div id="account" class="row" aria-label="ログイン中の会員"></div></header>
+<header class="top"><div class="brand"><div class="logo"><img src="./icon-192.png?v=olive2" alt="オリーブの輪・ゆるつな香川のロゴ" width="45" height="45"></div><div><h1>ゆるつな香川</h1><div class="muted">香川県ゆるつな倶楽部・会員専用アプリ v3.0-dev.10</div></div></div><div id="account" class="row" aria-label="ログイン中の会員"></div></header>
 
 <div id="updateBanner" class="update-banner hide" role="status"><span>新しいバージョンがあります。入力内容を保存してから更新してください。</span><button type="button" class="btn small" id="applyPwaUpdate">更新する</button></div>
 <!-- v2.9: LINEから外部ブラウザーへ移動し、スマホに追加する案内。ホーム画面アイコンからの起動時には隠す -->
@@ -421,10 +427,11 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
   <div class="panel"><div class="row"><h2>管理操作の履歴</h2><span class="muted">直近50件</span></div><div id="auditList" class="stack"></div></div>
 </section>
 </div>
-<footer class="footer">ゆるつな香川｜会員専用イベント管理アプリ v3.0-dev.9</footer>
+<footer class="footer">ゆるつな香川｜会員専用イベント管理アプリ v3.0-dev.10</footer>
 </div>
 <div id="eventOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"><div class="dialog"><div class="dialog-header"><h2 id="dialogTitle">イベントを企画する</h2><button class="btn light small" id="closeEvent">閉じる ✕</button></div><form id="eventForm" class="stack"><p id="eventDraftStatus" class="muted hide" role="status" aria-live="polite"></p><input id="eventId" type="hidden"><div class="field"><label for="title">イベント名 *</label><input id="title" required maxlength="90" placeholder="例：高松カラオケ会"></div><div class="grid"><div class="field"><label for="eventDate">開催日 *</label><input id="eventDate" type="date" required></div><div class="field"><label for="eventTime">開始時刻 *</label><input id="eventTime" type="time" required value="14:00"></div></div><div class="grid"><div class="field"><label for="area">地域 *</label><select id="area" required><option>高松</option><option>東讃</option><option>中讃</option><option>西讃</option><option>島しょ部</option><option>その他</option></select></div><div class="field"><label for="place">会場・集合場所 *</label><input id="place" required maxlength="120"></div></div><div class="grid"><div class="field"><label for="minimum">最低催行人数（人）</label><input id="minimum" type="number" min="1" max="100" value="3" required></div><div class="field"><label for="capacity">定員（0＝制限なし）</label><input id="capacity" type="number" min="0" max="200" value="0" required></div></div><div class="field"><label for="details">内容・参加費・注意事項</label><textarea id="details" maxlength="1200" placeholder="途中参加可、参加費は各自負担など"></textarea></div><p class="err" id="saveErr" role="alert"></p><button class="btn" id="submitEvent" type="submit">イベントを保存する</button><button class="btn outline hide" id="discardEventDraft" type="button">入力を取り消す</button></form></div></div>
-<div id="shareOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="shareTitle"><div class="dialog"><div class="dialog-header"><h2 id="shareTitle">イベントを案内する</h2><button type="button" id="closeShare" class="btn light small">閉じる</button></div><p class="muted">案内文とイベント専用リンクです。送信先はご自身で選んでください。</p><label for="shareText">案内文</label><textarea id="shareText" readonly rows="8"></textarea><div class="share-actions"><a id="shareLine" class="btn line" target="_blank" rel="noopener noreferrer">LINEで送る</a><button type="button" id="copyShare" class="btn outline">案内文をコピー</button><button type="button" id="copyShareLink" class="btn outline">リンクだけコピー</button></div><p id="shareResult" class="muted" role="status" aria-live="polite"></p></div></div>
+<div id="reportOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="reportTitle"><div class="dialog"><div class="dialog-header"><h2 id="reportTitle">活動報告を作る</h2><button type="button" id="closeReport" class="btn light small">閉じる</button></div><div id="reportEventName" class="report-event-name"></div><form id="reportForm" class="stack"><div class="field"><label for="reportAttendance">実際の参加人数（任意）</label><input id="reportAttendance" type="number" min="0" max="999" step="1" inputmode="numeric" placeholder="例：7"><span class="muted">参加回答数とは別に、実際の人数を入力してください。</span></div><div class="field"><label for="reportBody">活動内容・感想</label><textarea id="reportBody" required maxlength="1200" rows="6" placeholder="どんな活動をしたか、楽しかったこと、次回への一言など"></textarea></div><p class="muted">報告文はLINE等に共有できます。参加者の氏名や写真は本人の同意なく共有しないでください。アプリ内には保存されません。</p><p id="reportError" class="err" role="alert"></p><button type="submit" class="btn">報告文を確認する</button><button type="button" id="discardReport" class="btn outline">入力を取り消す</button></form></div></div>
+<div id="shareOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="shareTitle"><div class="dialog"><div class="dialog-header"><h2 id="shareTitle">イベントを案内する</h2><button type="button" id="closeShare" class="btn light small">閉じる</button></div><p id="shareHint" class="muted">案内文とイベント専用リンクです。送信先はご自身で選んでください。</p><label id="shareTextLabel" for="shareText">案内文</label><textarea id="shareText" readonly rows="8"></textarea><div class="share-actions"><a id="shareLine" class="btn line" target="_blank" rel="noopener noreferrer">LINEで送る</a><button type="button" id="copyShare" class="btn outline">案内文をコピー</button><button type="button" id="copyShareLink" class="btn outline">リンクだけコピー</button><button type="button" id="editSharedReport" class="btn outline hide">報告文を編集する</button></div><p id="shareResult" class="muted" role="status" aria-live="polite"></p></div></div>
 <div id="manageOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="manageTitle">
   <div class="dialog">
     <div class="dialog-header"><h2 id="manageTitle">会員管理</h2><button id="closeManage" class="btn light small">閉じる ✕</button></div>
@@ -469,6 +476,7 @@ let identityUnsub = null, dataUnsubs = [], adminUnsubs = [];
 let dataStarted = false, adminStarted = false, memberReady = false;
 let activeTab = 'events', selectedManage = null;
 let sharedEventId=readSharedEventId(location.href),eventsServerReady=false,sharePayload=null;
+let reportEditor=null;const reportDrafts=new Map();
 let calendarMonth=todayInJapan().slice(0,7),calendarSelected=todayInJapan(),calendarMine=false;
 let authGeneration = 0;
 let eventPeriod='upcoming';
@@ -501,7 +509,7 @@ function clearData() {
   adminUnsubs.forEach(fn => fn()); adminUnsubs = []; adminStarted = false;
   events = []; rsvps = []; members = []; adminLogs = [];
   rsvpPending.clear(); eventPeriod='upcoming'; eventDataReady=false; rsvpDataReady=false; eventsServerReady=false;
-  sharedEventId=readSharedEventId(location.href);closeShare();
+  sharedEventId=readSharedEventId(location.href);closeShare();resetActivityReport();
   calendarMonth=todayInJapan().slice(0,7);calendarSelected=todayInJapan();calendarMine=false;$('#calendarMine').checked=false;$('#calendarSummary').textContent='';
   for(const id of ['myUpcomingList','myMaybeList','myHostedList','myHistoryList']) $('#'+id).textContent='';
   for(const id of ['myUpcomingCount','myMaybeCount','myHostedCount','myHistoryCount']) $('#'+id).textContent='—';
@@ -933,6 +941,7 @@ function displayEvent(ev) {
   const my=answer(ev.id), isOwner=ev.organizerId === currentUser.uid || isAdmin();
   const allowed=ev.status !== 'cancelled' && !isPastEvent(ev);
   const saving=rsvpPending.has(ev.id);
+  const reportAllowed=canReportEvent(ev,currentUser.uid,isAdmin(),todayInJapan());
   const names=rsvps.filter(r => r.eventId === ev.id && r.status === 'yes').map(r => esc(r.name || '参加希望')).join('、');
   const full = ev.capacity > 0 && yes >= ev.capacity;
   return `<article class="panel event" data-event-card="${esc(ev.id)}">
@@ -947,6 +956,7 @@ function displayEvent(ev) {
       <button data-rsvp="${esc(ev.id)}" data-answer="no" class="${my === 'no' ? 'selected' : ''}" ${saving ? 'disabled' : ''} aria-pressed="${my === 'no'}">不参加</button></div>` : ''}
     <div class="row" style="margin-top:12px">
       ${isOwner ? `<div class="row"><button class="btn outline small" data-edit="${esc(ev.id)}">企画を編集</button>${ev.status !== 'cancelled' ? `<button class="btn danger small" data-cancel="${esc(ev.id)}">開催を中止する</button>` : ''}</div>` : '<span></span>'}
+      ${reportAllowed ? `<button type="button" class="btn outline small" data-report="${esc(ev.id)}">活動報告を作る</button>` : ''}
       <button class="btn light small" data-share="${esc(ev.id)}">LINEで案内</button>
     </div></article>`;
 }
@@ -1254,13 +1264,57 @@ function makeEventShare(ev){
   const text=['【ゆるつな倶楽部イベント】',ev.status==='cancelled'?'【中止】'+ev.title:ev.title,'日時：'+dateJP(ev.date)+' '+(ev.time||''),'場所：'+(ev.place||''),'地域：'+(ev.area||''),'', '詳細・参加回答（会員専用）',link].join('\n');
   return {link,text,line:'https://line.me/R/share?text='+encodeURIComponent(text)};
 }
+function canReportEvent(ev,uid,admin,today){
+  return !!(ev&&uid&&(ev.organizerId===uid||admin)&&ev.status!=='cancelled'&&typeof ev.date==='string'&&/^\d{4}-\d{2}-\d{2}$/.test(ev.date)&&ev.date<=today);
+}
+function validateActivityReport(attendance,body){
+  const report=String(body??'').trim(),value=String(attendance??'').trim();
+  if(!report||report.length>1200)return {error:'活動内容・感想を1〜1200文字で入力してください。'};
+  if(value&&(!/^\d{1,3}$/.test(value)||Number(value)>999))return {error:'参加人数は0〜999人の整数で入力してください。'};
+  return {body:report,attendance:value?String(Number(value)):''};
+}
+function makeActivityShare(ev,report){
+  const lines=['【ゆるつな倶楽部・活動報告】',ev.title,'開催日：'+dateJP(ev.date)];
+  if(report.attendance!=='')lines.push('参加人数：'+report.attendance+'名');
+  lines.push('',report.body);
+  const text=lines.join('\n');
+  return {text,link:makeEventShare(ev).link,line:'https://line.me/R/share?text='+encodeURIComponent(text),kind:'report',eventId:ev.id};
+}
+function openActivityReport(id){
+  if(!isActive())return;
+  const ev=events.find(e=>e.id===id);
+  if(!canReportEvent(ev,currentUser.uid,isAdmin(),todayInJapan()))return;
+  closeShare();
+  reportEditor={id,uid:currentUser.uid,generation:authGeneration};
+  const draft=reportDrafts.get(id);
+  $('#reportForm').reset();$('#reportAttendance').value=draft?.attendance||'';$('#reportBody').value=draft?.body||'';
+  $('#reportEventName').textContent=ev.title+' ／ '+dateJP(ev.date);
+  $('#reportError').textContent='';show('#reportOverlay',true);
+}
+function closeActivityReport(discard=false){
+  if(reportEditor&&isActive()&&reportEditor.uid===currentUser.uid&&reportEditor.generation===authGeneration){
+    const attendance=$('#reportAttendance').value,body=$('#reportBody').value;
+    if(discard||(!attendance&&!body.trim()))reportDrafts.delete(reportEditor.id);
+    else reportDrafts.set(reportEditor.id,{attendance,body});
+  }
+  reportEditor=null;$('#reportForm').reset();$('#reportEventName').textContent='';$('#reportError').textContent='';show('#reportOverlay',false);
+}
+function resetActivityReport(){
+  reportEditor=null;reportDrafts.clear();closeActivityReport(true);
+}
+function presentShare(payload){
+  sharePayload=payload;
+  const report=payload.kind==='report';
+  $('#shareTitle').textContent=report?'活動報告を確認する':'イベントを案内する';
+  $('#shareHint').textContent=report?'内容を確認し、送信先を選んでください。自動送信やアプリ内保存は行いません。':'案内文とイベント専用リンクです。送信先はご自身で選んでください。';
+  $('#shareTextLabel').textContent=report?'報告文':'案内文';
+  $('#copyShare').textContent=report?'報告文をコピー':'案内文をコピー';
+  show('#copyShareLink',!report);show('#editSharedReport',report);
+  $('#shareText').value=payload.text;$('#shareLine').href=payload.line;$('#shareResult').textContent='';show('#shareOverlay',true);
+}
 function share(ev){
   if(!isActive()||!ev||!/^[A-Za-z0-9_-]{1,128}$/.test(String(ev.id)))return;
-  sharePayload=makeEventShare(ev);
-  $('#shareText').value=sharePayload.text;
-  $('#shareLine').href=sharePayload.line;
-  $('#shareResult').textContent='';
-  show('#shareOverlay',true);
+  presentShare(makeEventShare(ev));
 }
 function closeShare(){
   sharePayload=null;$('#shareText').value='';$('#shareLine').removeAttribute('href');$('#shareResult').textContent='';show('#shareOverlay',false);
@@ -1276,10 +1330,24 @@ async function copyShared(kind){
     input.select();try{ok=document.execCommand('copy');}catch{}finally{input.remove();}
   }
   if(sharePayload===payload&&isActive()){
-    $('#shareResult').textContent=ok?(kind==='link'?'リンクをコピーしました。':'案内文をコピーしました。'):'コピーできませんでした。案内文を選択してコピーしてください。';
+    const label=kind==='link'?'リンク':payload.kind==='report'?'報告文':'案内文';
+    $('#shareResult').textContent=ok?label+'をコピーしました。':'コピーできませんでした。文章を選択してコピーしてください。';
     if(!ok){$('#shareText').focus();$('#shareText').select();}
   }
 }
+$('#closeReport').addEventListener('click',()=>closeActivityReport());
+$('#discardReport').addEventListener('click',()=>closeActivityReport(true));
+$('#reportForm').addEventListener('submit',event=>{
+  event.preventDefault();
+  if(!isActive()||!reportEditor||reportEditor.uid!==currentUser.uid||reportEditor.generation!==authGeneration)return;
+  const ev=events.find(e=>e.id===reportEditor.id);
+  if(!canReportEvent(ev,currentUser.uid,isAdmin(),todayInJapan())){$('#reportError').textContent='このイベントの報告文を作成できません。';return;}
+  const checked=validateActivityReport($('#reportAttendance').value,$('#reportBody').value);
+  if(checked.error){$('#reportError').textContent=checked.error;return;}
+  const payload=makeActivityShare(ev,checked);
+  closeActivityReport();presentShare(payload);
+});
+$('#editSharedReport').addEventListener('click',()=>{const id=sharePayload?.kind==='report'&&sharePayload.eventId;if(id)openActivityReport(id);});
 $('#closeShare').addEventListener('click',closeShare);
 $('#copyShare').addEventListener('click',()=>copyShared('text'));
 $('#copyShareLink').addEventListener('click',()=>copyShared('link'));
@@ -1366,6 +1434,7 @@ function attachClick(event) {
   if (d.rsvp) saveRsvp(d.rsvp,d.answer);
   if (d.edit) {const ev=events.find(e=>e.id===d.edit);if(ev)openEventDialog(ev);}
   if (d.cancel) {const ev=events.find(e=>e.id===d.cancel);if(ev&&(ev.organizerId===currentUser.uid||isAdmin())&&confirm('このイベントを中止しますか？'))updateDoc(doc(db,'events',ev.id),{status:'cancelled',updatedAt:serverTimestamp()}).catch(err=>alert(errorText(err)));}
+  if (d.report) {openActivityReport(d.report);return;}
   if (d.share) {const ev=events.find(e=>e.id===d.share);if(ev)share(ev);}
   if (d.day && /^\d{4}-\d{2}-\d{2}$/.test(d.day) && d.day.slice(0,7)===calendarMonth) {calendarSelected=d.day;renderCalendar();return;}
 }
