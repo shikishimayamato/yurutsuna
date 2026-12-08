@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#526b41"><title>ゆるつな香川｜会員専用アプリ v3.0-dev.1</title>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#526b41"><title>ゆるつな香川｜会員専用アプリ v3.0-dev.2</title>
 <style>
 :root{font-family:system-ui,-apple-system,'Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;background:#f2f7f5;color:#18352e;font-size:15px}*{box-sizing:border-box}body{margin:0}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}a{color:#176f66}.app{max-width:1000px;margin:auto;padding:0 16px 96px}.top{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:19px 0 16px}.brand{display:flex;align-items:center;gap:11px}.logo{width:45px;height:45px;border-radius:15px;display:grid;place-items:center;background:#168a7c;color:white;font-size:23px}h1{font-size:20px;margin:0}h2{font-size:18px;margin:0 0 12px}h3{font-size:16px;margin:0 0 8px}p{line-height:1.65}.muted{color:#617c72;font-size:13px}.badge{display:inline-block;border-radius:99px;padding:5px 9px;background:#e4f2ec;color:#176c61;font-size:12px;font-weight:700}.btn{border:0;border-radius:11px;background:#148777;color:white;font-weight:700;padding:11px 15px}.btn.light{background:#e5f1ed;color:#176f66}.btn.outline{border:1px solid #bdd9ce;background:white;color:#176f66}.btn.danger{background:#fce8e6;color:#ad3530}.btn.small{padding:7px 10px;font-size:13px}.panel{background:#fff;border:1px solid #dfebe6;border-radius:17px;padding:19px;margin:0 0 17px;box-shadow:0 3px 15px #15433508}.intro{background:linear-gradient(125deg,#126f6a,#43aa8c);color:white;border-radius:19px;padding:24px;margin-bottom:18px}.intro h2{font-size:24px}.intro p{margin:7px 0 0;color:#eafbf4}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.stack{display:grid;gap:13px}.grid{display:grid;gap:13px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.field{display:grid;gap:6px}label{font-size:13px;font-weight:700}.field input,.field textarea,.field select,.filter{border:1px solid #bbd2c8;border-radius:10px;padding:11px;width:100%;background:white;color:#173a31}.field textarea{min-height:85px;resize:vertical}small{color:#62776f}.notice{border:1px solid #dfd3ad;background:#fffae9;border-radius:10px;padding:11px;font-size:13px}.err{color:#b52e2e;font-size:13px;white-space:pre-wrap}.empty{padding:30px;text-align:center;color:#637a72;border:1px dashed #b9d4cb;border-radius:13px}.nav{display:flex;gap:7px;flex-wrap:wrap;padding-bottom:17px}.nav button{border:1px solid #d1e5db;border-radius:11px;background:white;color:#28665b;font-weight:700;padding:9px 14px}.nav button.active{background:#187e74;border-color:#187e74;color:white}.event{padding:17px}.event h3{margin:5px 0 9px}.details{color:#566e65;font-size:13px;line-height:1.7}.event p{white-space:pre-wrap;margin:9px 0}.counts{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}.counts span{background:#eff7f1;border-radius:9px;padding:6px 9px;font-size:12px}.answers{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 5px}.answers button{border:1px solid #c6ddd2;background:white;color:#1d5f53;border-radius:10px;padding:8px 12px}.answers button.selected{background:#147e72;color:white;border-color:#147e72}.names{font-size:12px;color:#648078}.calendarHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.week>div{text-align:center;font-size:12px;color:#71857e;padding:8px 0}.day{border:1px solid #e3ede8;background:white;min-height:66px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:5px;padding:7px 1px;cursor:pointer}.day.muted{opacity:.34}.dot{border-radius:99px;width:6px;height:6px;background:#139b82}.count{font-size:10px;color:#188378}.hide{display:none!important}.overlay{position:fixed;inset:0;background:#172a2485;display:grid;place-items:center;padding:15px;z-index:20}.dialog{background:white;border-radius:17px;width:min(560px,100%);max-height:92vh;overflow:auto;padding:18px}.dialog-header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}.dialog-header h2{margin:0}.footer{font-size:12px;text-align:center;color:#668076;padding:16px}.pill{border-radius:99px;padding:7px 11px;background:#e6f2ed;font-size:12px;color:#22695f}.loading{background:#fff;border-radius:10px;padding:14px;margin:0 0 16px}.delete-x{border:1px solid #e7b7b4;background:#fff6f5;color:#a52d2d;width:34px;height:34px;flex:0 0 34px;border-radius:50%;font-size:22px;font-weight:700;line-height:1;display:inline-flex;align-items:center;justify-content:center}.delete-x:focus-visible{outline:3px solid #a52d2d;outline-offset:2px}.delete-x:hover{background:#ffe5e2}.delete-x:disabled{opacity:.45}.past-label{font-size:12px;color:#63756d}@media(max-width:600px){.app{padding-inline:11px}.intro{padding:18px}.panel{padding:15px}.day{min-height:54px}.event{padding:14px}}
 .member-row{display:grid;gap:9px;padding:14px;border:1px solid #e1e9e5;border-radius:13px;background:#fcfffd}.member-row .name{font-size:16px;font-weight:700}.member-meta{font-size:12px;color:#5c746a}.flag{display:inline-block;padding:4px 8px;border-radius:8px;background:#e5f0ec;font-size:12px}.flag.suspended{color:#8d6000;background:#fff0d1}.flag.removed{color:#a33636;background:#ffe8e8}.flag.admin{color:#175d84;background:#e7f2fd}.audit-row{padding:10px;border-bottom:1px solid #e8efeb;font-size:13px;line-height:1.6}.audit-row:last-child{border-bottom:0}.audit-reason{white-space:pre-wrap;color:#5a6e66}.toast{position:fixed;right:16px;bottom:16px;background:#183c34;color:white;padding:12px 15px;border-radius:10px;z-index:40;max-width:400px;box-shadow:0 4px 18px #0003}.member-actions{display:flex;gap:6px;flex-wrap:wrap}.pendingHelp{background:#f2faf6;border:1px solid #b5d9c7;padding:12px;border-radius:12px}.subtleLink{border:0;background:none;color:#136e62;text-decoration:underline;padding:7px;cursor:pointer}.member-note{font-size:13px;white-space:pre-wrap;color:#526e64;line-height:1.6}.emailText{font-size:12px;color:#667c72;word-break:break-all}
@@ -103,7 +103,7 @@ a,.subtleLink{color:#506e3a}
 <meta name="mobile-web-app-capable" content="yes">
 </head><body>
 <div class="app">
-<header class="top"><div class="brand"><div class="logo"><img src="./icon-192.png?v=olive2" alt="オリーブの輪・ゆるつな香川のロゴ" width="45" height="45"></div><div><h1>ゆるつな香川</h1><div class="muted">香川県ゆるつな倶楽部・会員専用アプリ v3.0-dev.1</div></div></div><div id="account" class="row"></div></header>
+<header class="top"><div class="brand"><div class="logo"><img src="./icon-192.png?v=olive2" alt="オリーブの輪・ゆるつな香川のロゴ" width="45" height="45"></div><div><h1>ゆるつな香川</h1><div class="muted">香川県ゆるつな倶楽部・会員専用アプリ v3.0-dev.2</div></div></div><div id="account" class="row"></div></header>
 
 <div id="updateBanner" class="update-banner hide" role="status"><span>新しいバージョンがあります。入力内容を保存してから更新してください。</span><button type="button" class="btn small" id="applyPwaUpdate">更新する</button></div>
 <!-- v2.9: LINEから外部ブラウザーへ移動し、スマホに追加する案内。ホーム画面アイコンからの起動時には隠す -->
@@ -125,7 +125,8 @@ a,.subtleLink{color:#506e3a}
   </div>
   <div class="pwa-install-foot"><span>無料・登録済みの会員情報はそのまま</span><button id="pwaInstallLater" type="button" class="pwa-install-later">あとで</button></div>
 </section>
-<div id="status" class="loading">アプリを準備しています…</div>
+<div id="status" class="loading" role="status" aria-live="polite">アプリを準備しています…</div>
+<div id="authRetryPanel" class="panel hide"><h2>会員情報を確認できません</h2><p>通信状態を確認し、もう一度お試しください。入会申請をやり直す必要はありません。</p><p id="authRetryError" class="err" role="alert"></p><div class="row"><button id="retryIdentity" type="button" class="btn">もう一度確認する</button><button id="retryLogout" type="button" class="btn outline">ログアウト</button></div></div>
 <div id="setup" class="panel hide"><h2>初期設定が必要です</h2><p>Firebaseへの接続情報がまだ登録されていません。管理者が <code>index.html</code> 内の <code>firebaseConfig</code> を設定してからGitHub Pagesにアップロードしてください。</p><p class="muted">設定方法は同梱の「はじめにお読みください.txt」を参照してください。</p></div>
 <div id="login" class="panel hide"><h2>会員ログイン</h2>
 <div class="line-cta"><button type="button" id="lineLoginButton" class="btn line">LINEでログイン・入会申請</button>
@@ -206,7 +207,7 @@ a,.subtleLink{color:#506e3a}
   <div class="panel"><div class="row"><h2>管理操作の履歴</h2><span class="muted">直近50件</span></div><div id="auditList" class="stack"></div></div>
 </section>
 </div>
-<footer class="footer">ゆるつな香川｜会員専用イベント管理アプリ v3.0-dev.1</footer>
+<footer class="footer">ゆるつな香川｜会員専用イベント管理アプリ v3.0-dev.2</footer>
 </div>
 <div id="eventOverlay" class="overlay hide"><div class="dialog"><div class="dialog-header"><h2 id="dialogTitle">イベントを企画する</h2><button class="btn light small" id="closeEvent">閉じる ✕</button></div><form id="eventForm" class="stack"><input id="eventId" type="hidden"><div class="field"><label for="title">イベント名 *</label><input id="title" required maxlength="90" placeholder="例：高松カラオケ会"></div><div class="grid"><div class="field"><label for="eventDate">開催日 *</label><input id="eventDate" type="date" required></div><div class="field"><label for="eventTime">開始時刻 *</label><input id="eventTime" type="time" required value="14:00"></div></div><div class="grid"><div class="field"><label for="area">地域 *</label><select id="area" required><option>高松</option><option>東讃</option><option>中讃</option><option>西讃</option><option>島しょ部</option><option>その他</option></select></div><div class="field"><label for="place">会場・集合場所 *</label><input id="place" required maxlength="120"></div></div><div class="grid"><div class="field"><label for="minimum">最低催行人数</label><input id="minimum" type="number" min="1" max="100" value="3" required></div><div class="field"><label for="capacity">定員（0なら無制限）</label><input id="capacity" type="number" min="0" max="200" value="0" required></div></div><div class="field"><label for="details">内容・参加費・注意事項</label><textarea id="details" maxlength="1200" placeholder="途中参加可、参加費は各自負担など"></textarea></div><p class="err" id="saveErr"></p><button class="btn" id="submitEvent" type="submit">イベントを保存する</button></form></div></div>
 <div id="manageOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="manageTitle">
@@ -253,6 +254,8 @@ let identityUnsub = null, dataUnsubs = [], adminUnsubs = [];
 let dataStarted = false, adminStarted = false, memberReady = false;
 let activeTab = 'events', month = new Date(), selectedManage = null;
 let authGeneration = 0;
+let identityTimer = null;
+function stopIdentityTimer() { if (identityTimer !== null) clearTimeout(identityTimer); identityTimer = null; }
 function isUnregisteredLineOnlyUser(user) {
  const providers = user?.providerData?.map(p => p.providerId).filter(Boolean) || [];
  return providers.length === 1 && providers[0] === 'oidc.line';
@@ -276,18 +279,24 @@ function clearData() {
   dataUnsubs.forEach(fn => fn()); dataUnsubs = []; dataStarted = false;
   adminUnsubs.forEach(fn => fn()); adminUnsubs = []; adminStarted = false;
   events = []; rsvps = []; members = []; adminLogs = [];
+  selectedManage = null;
+  for (const id of ['eventsList','dayEvents','calDays','memberList','auditList','profileName','profileEmail','eventTotal','memberTotal']) $('#'+id).textContent = '';
+  $('#profileEditName').value = '';
+  if (activeTab === 'admin') activeTab = 'events';
   show('#manageOverlay', false); show('#eventOverlay', false);
   $('#account').textContent = '';
 }
 function clearSession() {
+  stopIdentityTimer();
   if (identityUnsub) identityUnsub(); identityUnsub = null;
   clearData(); member = null; memberReady = false;
+  show('#authRetryPanel', false);
   show('#main', false); show('#accessBlocked', false); show('#notMember', false);
   show('#pending', false); show('#signup', false); show('#login', false);
   show('#adminTab', false);
 }
-function isAdmin() { return !!(member?.role === 'admin' && member?.status === 'active'); }
-function isActive() { return !!(currentUser && member?.status === 'active'); }
+function isAdmin() { return isActive() && member?.role === 'admin'; }
+function isActive() { return !!(currentUser && memberReady && member?.status === 'active' && auth?.currentUser?.uid === currentUser.uid); }
 function stopAccess(status) {
   clearData(); memberReady = false;
   show('#main', false);
@@ -300,27 +309,35 @@ function stopAccess(status) {
 function subscribeActiveData() {
   if (dataStarted) return;
   dataStarted = true;
+  const generation = authGeneration;
   dataUnsubs.push(onSnapshot(collection(db, 'events'), snap => {
-    events = snap.docs.map(d => ({id:d.id, ...d.data()})); render();
+    if (generation !== authGeneration || !isActive()) return;
+    events = snap.docs.map(d => ({...d.data(), id:d.id})); render();
   }, err => message(errorText(err))));
   dataUnsubs.push(onSnapshot(collection(db, 'rsvps'), snap => {
-    rsvps = snap.docs.map(d => ({id:d.id, ...d.data()})); render();
+    if (generation !== authGeneration || !isActive()) return;
+    rsvps = snap.docs.map(d => ({...d.data(), id:d.id})); render();
   }, err => message(errorText(err))));
 }
 function subscribeAdminData() {
   if (adminStarted || !isAdmin()) return;
   adminStarted = true;
+  const generation = authGeneration;
   adminUnsubs.push(onSnapshot(collection(db, 'members'), snap => {
-    members = snap.docs.map(d => ({uid:d.id, ...d.data()})); renderAdmin();
+    if (generation !== authGeneration || !isAdmin()) return;
+    members = snap.docs.map(d => ({...d.data(), uid:d.id})); renderAdmin();
   }, err => message(errorText(err))));
   // SDKの query + limit を使い、直近50件の監査履歴を取得。
   adminUnsubs.push(onSnapshot(query(collection(db, 'adminLogs'), orderBy('createdAt', 'desc'), limit(50)), snap => {
-    adminLogs = snap.docs.map(d => ({id:d.id, ...d.data()})); renderAdmin();
+    if (generation !== authGeneration || !isAdmin()) return;
+    adminLogs = snap.docs.map(d => ({...d.data(), id:d.id})); renderAdmin();
   }, err => message(errorText(err))));
 }
 function stopAdminData() {
   adminUnsubs.forEach(fn => fn()); adminUnsubs = []; adminStarted = false;
   members = []; adminLogs = [];
+  $('#memberList').textContent = ''; $('#auditList').textContent = ''; $('#memberTotal').textContent = '';
+  selectedManage = null; show('#manageOverlay', false);
   if (activeTab === 'admin') activeTab = 'events';
 }
 function refreshProfileName() {
@@ -347,42 +364,59 @@ function showActiveApp() {
   render();
 }
 
+// Verify the membership on the server before showing an account or application form.
+function beginIdentity(user) {
+  const generation = ++authGeneration;
+  clearSession();
+  currentUser = user;
+  show('#login', !user);
+  if (!user) { show('#status', false); return; }
+  message('会員情報を確認しています…');
+  const stillCurrent = () => generation === authGeneration && auth?.currentUser?.uid === user.uid;
+  const failed = error => {
+    if (!stillCurrent()) return;
+    ++authGeneration;
+    clearSession();
+    show('#status', false);
+    $('#authRetryError').textContent = errorText(error);
+    show('#authRetryPanel', true);
+  };
+  identityTimer = setTimeout(() => failed({code:'unavailable'}), 15000);
+  identityUnsub = onSnapshot(doc(db, 'members', user.uid), {includeMetadataChanges:true}, snap => {
+    if (!stillCurrent()) return;
+    // Cached nonexistence, pending local writes, and offline data are not proof
+    // of a current membership status. Do not open a new application on this basis.
+    if (snap.metadata.fromCache || snap.metadata.hasPendingWrites) return;
+    stopIdentityTimer();
+    if (!snap.exists()) {
+      member = null; memberReady = false; clearData();
+      show('#main', false); show('#notMember', true); show('#pending', false); show('#accessBlocked', false); show('#status', false);
+      show('#existingMemberRecoveryCard', isUnregisteredLineOnlyUser(user));
+      show('#existingRecoveryConfirm', false);
+      return;
+    }
+    const oldRole = member?.role, oldStatus = member?.status;
+    member = snap.data();
+    if (member.status === 'pending') {
+      memberReady = false; clearData(); show('#main', false); show('#accessBlocked', false); show('#notMember', false); show('#pending', true); show('#status', false);
+      $('#pendingInfo').textContent = `表示名：${member.displayName || '申請者'} ／ 状態：承認待ち`;
+      return;
+    }
+    if (member.status !== 'active') { stopAccess(member.status); return; }
+    if (!memberReady || oldStatus !== 'active') { memberReady = true; showActiveApp(); }
+    else if (oldRole !== member.role) { if (isAdmin()) subscribeAdminData(); else stopAdminData(); show('#adminTab', isAdmin()); render(); }
+    else { render(); }
+    refreshProfileName();
+  }, failed);
+}
+$('#retryIdentity').addEventListener('click', () => beginIdentity(auth?.currentUser || null));
+$('#retryLogout').addEventListener('click', async () => {
+  try { await signOut(auth); } catch (error) { $('#authRetryError').textContent = errorText(error); }
+});
 try {
   const app = initializeApp(firebaseConfig);
   auth = getAuth(app); db = getFirestore(app);
-  onAuthStateChanged(auth, user => {
-    const currentGeneration = ++authGeneration;
-    clearSession(); currentUser = user;
-    show('#login', !user);
-    if (!user) { show('#status', false); return; }
-    message('会員情報を確認しています…');
-    identityUnsub = onSnapshot(doc(db, 'members', user.uid), snap => {
-      if (currentGeneration !== authGeneration) return;
-      if (!snap.exists()) {
-        member = null; memberReady = false; clearData();
-        show('#main', false); show('#notMember', true); show('#pending', false); show('#accessBlocked', false); show('#status', false);
-         show('#existingMemberRecoveryCard', isUnregisteredLineOnlyUser(user));
-         show('#existingRecoveryConfirm', false);
-        return;
-      }
-      const oldRole = member?.role;
-      const oldStatus = member?.status;
-      member = snap.data();
-      if (member.status === 'pending') {
-        clearData(); show('#main', false); show('#accessBlocked', false); show('#notMember', false); show('#pending', true); show('#status', false);
-        $('#pendingInfo').textContent = `表示名：${member.displayName || '申請者'} ／ 状態：承認待ち`;
-        return;
-      }
-      if (member.status !== 'active') { stopAccess(member.status); return; }
-      if (oldStatus !== 'active') { memberReady = true; showActiveApp(); }
-      else if (oldRole !== member.role) { if (isAdmin()) subscribeAdminData(); else stopAdminData(); show('#adminTab', isAdmin()); render(); }
-      else { render(); }
-      refreshProfileName();
-    }, err => {
-      if (currentGeneration !== authGeneration) return;
-      clearData(); show('#main', false); message(errorText(err));
-    });
-  });
+  onAuthStateChanged(auth, beginIdentity, error => message(errorText(error)));
 } catch (err) { message('Firebase初期化に失敗しました：' + errorText(err)); }
 
 // v2.8：表示名だけを本人が変更。過去の表示用コピーも本人の記録に限定して同期する。
@@ -470,6 +504,7 @@ $('#lineLoginButton').addEventListener('click', async () => {
   $('#lineLoginErr').textContent = '';
   button.disabled = true;
   try {
+    if (!auth) throw new Error('認証の準備が完了していません。ページを開き直してください。');
     if (auth.currentUser) throw new Error('すでにログインしています。');
     await signInWithPopup(auth, makeLineProvider());
     // 会員データの取得・申請画面への遷移は、既存のonAuthStateChangedに任せる。
@@ -549,9 +584,11 @@ $('#backToLogin').addEventListener('click', () => { show('#signup', false); show
 function authError(err) {
   if (err?.code === 'auth/email-already-in-use') return 'このメールアドレスは登録されています。ログインをお試しください。';
   if (err?.code === 'auth/weak-password') return 'パスワードの強度が不足しています。別のパスワードを設定してください。';
+  if (err?.code === 'auth/network-request-failed') return '通信できません。接続を確認してから、もう一度ログインしてください。';
+  if (err?.code === 'auth/cancelled-popup-request') return '認証画面が重複しました。開いている認証画面を閉じてから再試行してください。';
   if (err?.code === 'auth/too-many-requests') return '試行回数が多いため、一時的に制限されています。時間をおいてください。';
   if (err?.code === 'auth/invalid-email') return 'メールアドレスを確認してください。';
-  if (err?.code === 'permission-denied') return '会員申請の保存が拒否されました。Firestoreルールがv2.2に更新されているか確認してください。';
+  if (err?.code === 'permission-denied') return '操作が許可されませんでした。繰り返し入会申請せず、運営者にご相談ください。';
   if (err?.code === 'auth/popup-blocked' || err?.code === 'auth/operation-not-supported-in-this-environment') return 'LINE認証画面を開けませんでした。LINE内ブラウザーではなくSafariまたはChromeで開き、再度お試しください。';
   if (err?.code === 'auth/requires-recent-login') return '本人確認の期限が切れました。LINEで再認証してください。';
    if (err?.code === 'auth/popup-closed-by-user') return 'LINE認証画面を閉じたため、処理を取り消しました。';
