@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#526b41"><title>ゆるつな香川｜会員専用アプリ v3.0-dev.4</title>
+<html lang="ja"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#526b41"><title>ゆるつな香川｜会員専用アプリ v3.0-dev.5</title>
 <style>
 :root{font-family:system-ui,-apple-system,'Hiragino Kaku Gothic ProN','Yu Gothic',Meiryo,sans-serif;background:#f2f7f5;color:#18352e;font-size:15px}*{box-sizing:border-box}body{margin:0}button,input,textarea,select{font:inherit}button{cursor:pointer}button:disabled{cursor:not-allowed;opacity:.55}a{color:#176f66}.app{max-width:1000px;margin:auto;padding:0 16px 96px}.top{display:flex;justify-content:space-between;gap:12px;align-items:center;padding:19px 0 16px}.brand{display:flex;align-items:center;gap:11px}.logo{width:45px;height:45px;border-radius:15px;display:grid;place-items:center;background:#168a7c;color:white;font-size:23px}h1{font-size:20px;margin:0}h2{font-size:18px;margin:0 0 12px}h3{font-size:16px;margin:0 0 8px}p{line-height:1.65}.muted{color:#617c72;font-size:13px}.badge{display:inline-block;border-radius:99px;padding:5px 9px;background:#e4f2ec;color:#176c61;font-size:12px;font-weight:700}.btn{border:0;border-radius:11px;background:#148777;color:white;font-weight:700;padding:11px 15px}.btn.light{background:#e5f1ed;color:#176f66}.btn.outline{border:1px solid #bdd9ce;background:white;color:#176f66}.btn.danger{background:#fce8e6;color:#ad3530}.btn.small{padding:7px 10px;font-size:13px}.panel{background:#fff;border:1px solid #dfebe6;border-radius:17px;padding:19px;margin:0 0 17px;box-shadow:0 3px 15px #15433508}.intro{background:linear-gradient(125deg,#126f6a,#43aa8c);color:white;border-radius:19px;padding:24px;margin-bottom:18px}.intro h2{font-size:24px}.intro p{margin:7px 0 0;color:#eafbf4}.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}.stack{display:grid;gap:13px}.grid{display:grid;gap:13px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr))}.field{display:grid;gap:6px}label{font-size:13px;font-weight:700}.field input,.field textarea,.field select,.filter{border:1px solid #bbd2c8;border-radius:10px;padding:11px;width:100%;background:white;color:#173a31}.field textarea{min-height:85px;resize:vertical}small{color:#62776f}.notice{border:1px solid #dfd3ad;background:#fffae9;border-radius:10px;padding:11px;font-size:13px}.err{color:#b52e2e;font-size:13px;white-space:pre-wrap}.empty{padding:30px;text-align:center;color:#637a72;border:1px dashed #b9d4cb;border-radius:13px}.nav{display:flex;gap:7px;flex-wrap:wrap;padding-bottom:17px}.nav button{border:1px solid #d1e5db;border-radius:11px;background:white;color:#28665b;font-weight:700;padding:9px 14px}.nav button.active{background:#187e74;border-color:#187e74;color:white}.event{padding:17px}.event h3{margin:5px 0 9px}.details{color:#566e65;font-size:13px;line-height:1.7}.event p{white-space:pre-wrap;margin:9px 0}.counts{display:flex;gap:9px;flex-wrap:wrap;margin:10px 0}.counts span{background:#eff7f1;border-radius:9px;padding:6px 9px;font-size:12px}.answers{display:flex;gap:6px;flex-wrap:wrap;margin:12px 0 5px}.answers button{border:1px solid #c6ddd2;background:white;color:#1d5f53;border-radius:10px;padding:8px 12px}.answers button.selected{background:#147e72;color:white;border-color:#147e72}.names{font-size:12px;color:#648078}.calendarHead{display:flex;align-items:center;justify-content:space-between;margin-bottom:15px}.week{display:grid;grid-template-columns:repeat(7,minmax(0,1fr));gap:4px}.week>div{text-align:center;font-size:12px;color:#71857e;padding:8px 0}.day{border:1px solid #e3ede8;background:white;min-height:66px;border-radius:10px;display:flex;flex-direction:column;align-items:center;gap:5px;padding:7px 1px;cursor:pointer}.day.muted{opacity:.34}.dot{border-radius:99px;width:6px;height:6px;background:#139b82}.count{font-size:10px;color:#188378}.hide{display:none!important}.overlay{position:fixed;inset:0;background:#172a2485;display:grid;place-items:center;padding:15px;z-index:20}.dialog{background:white;border-radius:17px;width:min(560px,100%);max-height:92vh;overflow:auto;padding:18px}.dialog-header{display:flex;align-items:center;justify-content:space-between;gap:8px;margin-bottom:14px}.dialog-header h2{margin:0}.footer{font-size:12px;text-align:center;color:#668076;padding:16px}.pill{border-radius:99px;padding:7px 11px;background:#e6f2ed;font-size:12px;color:#22695f}.loading{background:#fff;border-radius:10px;padding:14px;margin:0 0 16px}.delete-x{border:1px solid #e7b7b4;background:#fff6f5;color:#a52d2d;width:34px;height:34px;flex:0 0 34px;border-radius:50%;font-size:22px;font-weight:700;line-height:1;display:inline-flex;align-items:center;justify-content:center}.delete-x:focus-visible{outline:3px solid #a52d2d;outline-offset:2px}.delete-x:hover{background:#ffe5e2}.delete-x:disabled{opacity:.45}.past-label{font-size:12px;color:#63756d}@media(max-width:600px){.app{padding-inline:11px}.intro{padding:18px}.panel{padding:15px}.day{min-height:54px}.event{padding:14px}}
 .member-row{display:grid;gap:9px;padding:14px;border:1px solid #e1e9e5;border-radius:13px;background:#fcfffd}.member-row .name{font-size:16px;font-weight:700}.member-meta{font-size:12px;color:#5c746a}.flag{display:inline-block;padding:4px 8px;border-radius:8px;background:#e5f0ec;font-size:12px}.flag.suspended{color:#8d6000;background:#fff0d1}.flag.removed{color:#a33636;background:#ffe8e8}.flag.admin{color:#175d84;background:#e7f2fd}.audit-row{padding:10px;border-bottom:1px solid #e8efeb;font-size:13px;line-height:1.6}.audit-row:last-child{border-bottom:0}.audit-reason{white-space:pre-wrap;color:#5a6e66}.toast{position:fixed;right:16px;bottom:16px;background:#183c34;color:white;padding:12px 15px;border-radius:10px;z-index:40;max-width:400px;box-shadow:0 4px 18px #0003}.member-actions{display:flex;gap:6px;flex-wrap:wrap}.pendingHelp{background:#f2faf6;border:1px solid #b5d9c7;padding:12px;border-radius:12px}.subtleLink{border:0;background:none;color:#136e62;text-decoration:underline;padding:7px;cursor:pointer}.member-note{font-size:13px;white-space:pre-wrap;color:#526e64;line-height:1.6}.emailText{font-size:12px;color:#667c72;word-break:break-all}
@@ -200,13 +200,19 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
 }
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation-duration:.01ms!important;transition-duration:.01ms!important}}
 
-/* v3.0-dev.4: a single-row menu. Only Events has a visible text label. */
+/* v3.0-dev.5: a single-row menu. Only Events has a visible text label. */
 .nav{display:flex;flex-wrap:nowrap;align-items:stretch;gap:7px}
 .nav button{position:relative;flex:0 0 54px;min-width:0;min-height:52px;height:52px;padding:0;flex-direction:row;white-space:nowrap;overflow-wrap:normal;font-size:16px;border-radius:11px}
 .nav button[data-tab="events"]{flex:1 1 0;font-size:17px;font-weight:800;padding-inline:10px}
 .nav .nav-icon{width:25px;height:25px;flex:none}
 .nav-count{position:absolute;top:3px;right:3px;border-radius:99px;min-width:18px;height:18px;padding:0 4px;display:grid;place-items:center;font-size:10px;line-height:1;font-weight:800;background:#ac4438;color:#fff}
 @media(max-width:360px){.nav{gap:5px}.nav button{flex-basis:48px}.nav button[data-tab="events"]{flex:1 1 0;font-size:16px}.nav .nav-icon{width:23px;height:23px}}
+
+/* Event editor: clear primary action, compact helper and readable validation. */
+#eventDraftStatus{margin:0;background:var(--soft);border-radius:9px;padding:10px 12px;font-size:14px}
+#eventForm #submitEvent{width:100%;min-height:52px}
+#eventForm #discardEventDraft{width:100%;min-height:44px}
+#saveErr:empty{display:none}
 </style><link rel="manifest" href="./manifest.json">
 <link rel="icon" type="image/png" sizes="192x192" href="./icon-192.png?v=olive2">
 <link rel="apple-touch-icon" sizes="180x180" href="./apple-touch-icon.png?v=olive2">
@@ -216,7 +222,7 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
 <meta name="mobile-web-app-capable" content="yes">
 </head><body>
 <div class="app">
-<header class="top"><div class="brand"><div class="logo"><img src="./icon-192.png?v=olive2" alt="オリーブの輪・ゆるつな香川のロゴ" width="45" height="45"></div><div><h1>ゆるつな香川</h1><div class="muted">香川県ゆるつな倶楽部・会員専用アプリ v3.0-dev.4</div></div></div><div id="account" class="row"></div></header>
+<header class="top"><div class="brand"><div class="logo"><img src="./icon-192.png?v=olive2" alt="オリーブの輪・ゆるつな香川のロゴ" width="45" height="45"></div><div><h1>ゆるつな香川</h1><div class="muted">香川県ゆるつな倶楽部・会員専用アプリ v3.0-dev.5</div></div></div><div id="account" class="row"></div></header>
 
 <div id="updateBanner" class="update-banner hide" role="status"><span>新しいバージョンがあります。入力内容を保存してから更新してください。</span><button type="button" class="btn small" id="applyPwaUpdate">更新する</button></div>
 <!-- v2.9: LINEから外部ブラウザーへ移動し、スマホに追加する案内。ホーム画面アイコンからの起動時には隠す -->
@@ -320,9 +326,9 @@ label{font-size:15px;line-height:1.4;color:var(--ink)}
   <div class="panel"><div class="row"><h2>管理操作の履歴</h2><span class="muted">直近50件</span></div><div id="auditList" class="stack"></div></div>
 </section>
 </div>
-<footer class="footer">ゆるつな香川｜会員専用イベント管理アプリ v3.0-dev.4</footer>
+<footer class="footer">ゆるつな香川｜会員専用イベント管理アプリ v3.0-dev.5</footer>
 </div>
-<div id="eventOverlay" class="overlay hide"><div class="dialog"><div class="dialog-header"><h2 id="dialogTitle">イベントを企画する</h2><button class="btn light small" id="closeEvent">閉じる ✕</button></div><form id="eventForm" class="stack"><input id="eventId" type="hidden"><div class="field"><label for="title">イベント名 *</label><input id="title" required maxlength="90" placeholder="例：高松カラオケ会"></div><div class="grid"><div class="field"><label for="eventDate">開催日 *</label><input id="eventDate" type="date" required></div><div class="field"><label for="eventTime">開始時刻 *</label><input id="eventTime" type="time" required value="14:00"></div></div><div class="grid"><div class="field"><label for="area">地域 *</label><select id="area" required><option>高松</option><option>東讃</option><option>中讃</option><option>西讃</option><option>島しょ部</option><option>その他</option></select></div><div class="field"><label for="place">会場・集合場所 *</label><input id="place" required maxlength="120"></div></div><div class="grid"><div class="field"><label for="minimum">最低催行人数</label><input id="minimum" type="number" min="1" max="100" value="3" required></div><div class="field"><label for="capacity">定員（0なら無制限）</label><input id="capacity" type="number" min="0" max="200" value="0" required></div></div><div class="field"><label for="details">内容・参加費・注意事項</label><textarea id="details" maxlength="1200" placeholder="途中参加可、参加費は各自負担など"></textarea></div><p class="err" id="saveErr"></p><button class="btn" id="submitEvent" type="submit">イベントを保存する</button></form></div></div>
+<div id="eventOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="dialogTitle"><div class="dialog"><div class="dialog-header"><h2 id="dialogTitle">イベントを企画する</h2><button class="btn light small" id="closeEvent">閉じる ✕</button></div><form id="eventForm" class="stack"><p id="eventDraftStatus" class="muted hide" role="status" aria-live="polite"></p><input id="eventId" type="hidden"><div class="field"><label for="title">イベント名 *</label><input id="title" required maxlength="90" placeholder="例：高松カラオケ会"></div><div class="grid"><div class="field"><label for="eventDate">開催日 *</label><input id="eventDate" type="date" required></div><div class="field"><label for="eventTime">開始時刻 *</label><input id="eventTime" type="time" required value="14:00"></div></div><div class="grid"><div class="field"><label for="area">地域 *</label><select id="area" required><option>高松</option><option>東讃</option><option>中讃</option><option>西讃</option><option>島しょ部</option><option>その他</option></select></div><div class="field"><label for="place">会場・集合場所 *</label><input id="place" required maxlength="120"></div></div><div class="grid"><div class="field"><label for="minimum">最低催行人数（人）</label><input id="minimum" type="number" min="1" max="100" value="3" required></div><div class="field"><label for="capacity">定員（0＝制限なし）</label><input id="capacity" type="number" min="0" max="200" value="0" required></div></div><div class="field"><label for="details">内容・参加費・注意事項</label><textarea id="details" maxlength="1200" placeholder="途中参加可、参加費は各自負担など"></textarea></div><p class="err" id="saveErr" role="alert"></p><button class="btn" id="submitEvent" type="submit">イベントを保存する</button><button class="btn outline hide" id="discardEventDraft" type="button">入力を取り消す</button></form></div></div>
 <div id="manageOverlay" class="overlay hide" role="dialog" aria-modal="true" aria-labelledby="manageTitle">
   <div class="dialog">
     <div class="dialog-header"><h2 id="manageTitle">会員管理</h2><button id="closeManage" class="btn light small">閉じる ✕</button></div>
@@ -367,6 +373,7 @@ let identityUnsub = null, dataUnsubs = [], adminUnsubs = [];
 let dataStarted = false, adminStarted = false, memberReady = false;
 let activeTab = 'events', month = new Date(), selectedManage = null;
 let authGeneration = 0;
+let eventDrafts = new Map(), eventEditor = null, eventSaving = null;
 let identityTimer = null;
 function stopIdentityTimer() { if (identityTimer !== null) clearTimeout(identityTimer); identityTimer = null; }
 function isUnregisteredLineOnlyUser(user) {
@@ -393,6 +400,7 @@ function clearData() {
   adminUnsubs.forEach(fn => fn()); adminUnsubs = []; adminStarted = false;
   events = []; rsvps = []; members = []; adminLogs = [];
   selectedManage = null;
+  resetEventEditorSession();
   for (const id of ['eventsList','dayEvents','calDays','memberList','auditList','profileName','profileEmail','eventTotal','memberTotal']) $('#'+id).textContent = '';
   $('#profileEditName').value = '';
   if (activeTab === 'admin') activeTab = 'events';
@@ -856,33 +864,92 @@ function renderCalendar() {
 }
 $('#prevMonth').addEventListener('click', () => {month=new Date(month.getFullYear(),month.getMonth()-1,1); renderCalendar();});
 $('#nextMonth').addEventListener('click', () => {month=new Date(month.getFullYear(),month.getMonth()+1,1); renderCalendar();});
+// Keep unsaved input in memory, scoped to the current account and event.
+const eventFields = ['title','eventDate','eventTime','place','area','minimum','capacity','details'];
+function readEventFields() { return Object.fromEntries(eventFields.map(id=>[id,$('#'+id).value])); }
+function fillEventFields(values) { for(const id of eventFields) $('#'+id).value=String(values[id]??''); }
+function sameEventFields(a,b) { return eventFields.every(id=>String(a[id]??'')===String(b[id]??'')); }
+function resetEventEditorSession() {
+  eventDrafts.clear(); eventEditor=null; eventSaving=null;
+  $('#eventForm').reset(); $('#eventDate').removeAttribute('min');
+  for(const field of ['title','eventDate','eventTime','place','area','minimum','capacity','details']) $('#'+field).disabled=false;
+  $('#submitEvent').disabled=false; $('#submitEvent').textContent='イベントを保存する';
+  $('#closeEvent').disabled=false; $('#discardEventDraft').disabled=false;
+  show('#discardEventDraft',false); show('#eventDraftStatus',false);
+  $('#eventDraftStatus').textContent=''; $('#saveErr').textContent='';
+}
 function openEventDialog(ev) {
-  if (!isActive()) return;
+  if (!isActive() || eventSaving || eventEditor) return;
+  if (ev && ev.organizerId !== currentUser.uid && !isAdmin()) return;
+  const id=ev?.id || '', key=id?'edit:'+id:'new';
+  const baseline={title:ev?.title||'',eventDate:ev?.date||todayInJapan(),eventTime:ev?.time||'14:00',place:ev?.place||'',area:ev?.area||'高松',minimum:String(ev?.minimum??3),capacity:String(ev?.capacity??0),details:ev?.details||''};
+  const draft=eventDrafts.get(key);
+  eventEditor={id,key,baseline,uid:currentUser.uid,generation:authGeneration};
   $('#eventForm').reset(); $('#saveErr').textContent='';
-  $('#eventId').value=ev?.id || ''; $('#dialogTitle').textContent=ev ? '企画を編集する' : '新しいイベントを企画する';
-  $('#title').value=ev?.title || ''; $('#eventDate').value=ev?.date || '';
-  $('#eventTime').value=ev?.time || '14:00'; $('#place').value=ev?.place || '';
-  $('#area').value=ev?.area || '高松'; $('#minimum').value=ev?.minimum ?? 3;
-  $('#capacity').value=ev?.capacity ?? 0; $('#details').value=ev?.details || '';
-  show('#eventOverlay', true);
+  $('#eventId').value=id;
+  $('#dialogTitle').textContent=ev?'企画を編集する':'新しいイベントを企画する';
+  if(id) $('#eventDate').removeAttribute('min'); else $('#eventDate').min=todayInJapan();
+  fillEventFields(draft||baseline);
+  $('#submitEvent').textContent=ev?'変更を保存する':'イベントを登録する';
+  $('#eventDraftStatus').textContent=draft?'前回の入力を復元しました。':'閉じても入力内容はこの画面を開いている間だけ保持されます。';
+  show('#eventDraftStatus',true);
+  show('#discardEventDraft',!!draft||!sameEventFields(readEventFields(),baseline));
+  show('#eventOverlay',true);
+}
+function closeEventEditor(discard=false) {
+  if (!eventEditor || eventSaving) return;
+  const {key,baseline}=eventEditor;
+  const fields=readEventFields();
+  if(discard||sameEventFields(fields,baseline))eventDrafts.delete(key);
+  else {eventDrafts.set(key,fields);toast('入力を一時保存しました。同じ企画を開くと復元されます。');}
+  eventEditor=null; $('#eventForm').reset(); show('#eventOverlay',false);
+}
+function validateEventFields(f,isNew,today) {
+  const title=f.title.trim(),place=f.place.trim(),details=f.details.trim(),date=f.eventDate,time=f.eventTime;
+  if(!title||title.length>90)return {error:'イベント名を1〜90文字で入力してください。',field:'title'};
+  if(!/^\d{4}-\d{2}-\d{2}$/.test(date)||!Number.isFinite(Date.parse(date+'T00:00:00Z'))||new Date(date+'T00:00:00Z').toISOString().slice(0,10)!==date)return {error:'正しい開催日を選んでください。',field:'eventDate'};
+  if(isNew&&date<today)return {error:'新規イベントは今日以降の日付を選んでください。',field:'eventDate'};
+  if(!/^([01]\d|2[0-3]):[0-5]\d$/.test(time))return {error:'正しい開始時刻を選んでください。',field:'eventTime'};
+  if(!['高松','東讃','中讃','西讃','島しょ部','その他'].includes(f.area))return {error:'地域を選んでください。',field:'area'};
+  if(!place||place.length>120)return {error:'会場・集合場所を1〜120文字で入力してください。',field:'place'};
+  const minimum=Number(f.minimum),capacity=Number(f.capacity);
+  if(!f.minimum.trim()||!Number.isInteger(minimum)||minimum<1||minimum>100)return {error:'最低催行人数は1〜100人で入力してください。',field:'minimum'};
+  if(!f.capacity.trim()||!Number.isInteger(capacity)||capacity<0||capacity>200)return {error:'定員は0〜200人で入力してください。',field:'capacity'};
+  if(capacity&&capacity<minimum)return {error:'定員は最低催行人数以上にしてください。',field:'capacity'};
+  if(details.length>1200)return {error:'内容は1200文字以内で入力してください。',field:'details'};
+  return {data:{title,date,time,place,area:f.area,details,minimum,capacity}};
 }
 $('#newEvent').addEventListener('click', () => openEventDialog());
-$('#closeEvent').addEventListener('click', () => show('#eventOverlay', false));
+$('#closeEvent').addEventListener('click', () => closeEventEditor());
+$('#discardEventDraft').addEventListener('click', () => closeEventEditor(true));
+$('#eventForm').addEventListener('input', () => {
+  if(!eventEditor||eventSaving)return;
+  show('#discardEventDraft', !sameEventFields(readEventFields(),eventEditor.baseline)||eventDrafts.has(eventEditor.key));
+});
 $('#eventForm').addEventListener('submit', async event => {
-  event.preventDefault(); if (!isActive()) return;
-  const id=$('#eventId').value.trim(), minimum=Number($('#minimum').value), capacity=Number($('#capacity').value);
-  if (capacity && capacity < minimum) {$('#saveErr').textContent='定員は最低催行人数以上にしてください。';return;}
-  const data={title:$('#title').value.trim(),date:$('#eventDate').value,time:$('#eventTime').value,place:$('#place').value.trim(),area:$('#area').value,details:$('#details').value.trim(),minimum,capacity,updatedAt:serverTimestamp()};
-  const btn=$('#submitEvent');btn.disabled=true;$('#saveErr').textContent='';
+  event.preventDefault();
+  if(!isActive()||!eventEditor||eventSaving)return;
+  const editor=eventEditor, id=editor.id;
+  const checked=validateEventFields(readEventFields(),!id,todayInJapan());
+  if(checked.error){$('#saveErr').textContent=checked.error;$('#'+checked.field).focus();return;}
+  const data={...checked.data,updatedAt:serverTimestamp()};
+  const btn=$('#submitEvent'),token={};
+  eventSaving=token; btn.disabled=true; $('#closeEvent').disabled=true; $('#discardEventDraft').disabled=true;
+  for(const field of eventFields) $('#'+field).disabled=true;
+  const normalLabel=btn.textContent; btn.textContent='保存中…'; $('#saveErr').textContent='';
+  const current=()=>eventSaving===token&&eventEditor===editor&&authGeneration===editor.generation&&currentUser?.uid===editor.uid;
   try {
     if (id) {
       const old=events.find(ev=>ev.id===id);
       if (!old || (old.organizerId !== currentUser.uid && !isAdmin())) throw Error('編集権限がありません');
       await updateDoc(doc(db,'events',id),data);
-    } else await addDoc(collection(db,'events'), {...data,organizerId:currentUser.uid,organizerName:member.displayName||'会員',status:'open',createdAt:serverTimestamp()});
-    show('#eventOverlay',false);toast('イベントを保存しました。');
-  } catch(err) {$('#saveErr').textContent=errorText(err);}
-  finally {btn.disabled=false;}
+    } else await addDoc(collection(db,'events'), {...data,organizerId:editor.uid,organizerName:member.displayName||'会員',status:'open',createdAt:serverTimestamp()});
+    if(current()) {
+      eventDrafts.delete(editor.key);eventEditor=null;
+      $('#eventForm').reset();show('#eventOverlay',false);toast('イベントを保存しました。');
+    }
+  } catch(err) {if(current())$('#saveErr').textContent=errorText(err);}
+  finally {if(eventSaving===token){eventSaving=null;btn.disabled=false;btn.textContent=normalLabel;$('#closeEvent').disabled=false;$('#discardEventDraft').disabled=false;for(const field of eventFields)$('#'+field).disabled=false;}}
 });
 async function saveRsvp(id, status) {
   if (!isActive()) return;
